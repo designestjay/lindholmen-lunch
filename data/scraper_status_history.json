@@ -163,8 +163,8 @@
     },
     {
       "date": "2026-11-30",
-      "status": "wrong_week",
-      "reason": "wrong_week"
+      "status": "fresh",
+      "reason": ""
     }
   ],
   "DistrictOneScraper": [
@@ -541,8 +541,8 @@
     },
     {
       "date": "2026-11-30",
-      "status": "missing",
-      "reason": "empty"
+      "status": "fresh",
+      "reason": ""
     }
   ]
 }

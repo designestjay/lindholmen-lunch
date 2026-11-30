@@ -1,9 +1,11 @@
 {
   "day": "monday",
-  "scraped_at": "2026-11-30T08:24+01:00",
+  "scraped_at": "2026-11-30T17:46+01:00",
   "fresh": [
     "KooperativetScraper",
     "BombayBistroScraper",
+    "CuckoosNestScraper",
+    "Uni3WorldOfFoodScraper",
     "MissFScraper",
     "BennePastabarScraper",
     "BistrotScraper",
@@ -15,17 +17,12 @@
   "stale": [],
   "missing": [
     "DistrictOneScraper",
-    "Uni3WorldOfFoodScraper",
     "LsKitchenScraper"
   ],
-  "wrong_week": [
-    "CuckoosNestScraper"
-  ],
+  "wrong_week": [],
   "closed": [],
   "missing_reason": {
     "DistrictOneScraper": "http_404",
-    "CuckoosNestScraper": "wrong_week",
-    "Uni3WorldOfFoodScraper": "empty",
     "LsKitchenScraper": "empty"
   }
 }
