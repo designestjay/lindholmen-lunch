@@ -17,45 +17,45 @@
         ]
       },
       {
-        "name": "French Style Caramelized Onion and Chili Ramen",
+        "name": "”Taco Bowl”",
         "category": "VECKANS SPECIAL",
-        "description": "Udonnudlar i sötsyrlig buljong smaksatt med karamelliserad lök, toppas med pak choi, sticklök, böngroddar, 67graders ägg, chili & misoolja, nattbakad gårdsgris & koriander",
+        "description": "Kryddig nötfärs med ris serveras med massa goda tacogrönsaker, salsa &varm ostsås smaksatt med jalapeños toppas med friterade nachochips",
         "price": "130 kr",
         "tags": [
-          "japanese",
-          "soup"
+          "mexican",
+          "beef",
+          "taco"
         ],
         "emoji_tags": [
-          "🇯🇵",
-          "🥣"
+          "🇲🇽",
+          "🐄",
+          "🌮"
         ]
       },
       {
-        "name": "VEG French Style Caramelized Onion and Chili Ramen",
+        "name": "”VEG Taco Bowl”",
         "category": "VECKANS SPECIAL",
-        "description": "Udonnudlar i sötsyrlig buljong smaksatt med karamelliserad lök, toppas med pak choi, sticklök, böngroddar, 67graders ägg, chili & misoolja,  friterad tofu & koriander",
+        "description": "Kryddig ”ärtfärs” med ris serveras med massa goda tacogrönsaker, salsa& varm ostsås smaksatt med jalapeños toppas med friterad nachochips",
         "price": "130 kr",
         "tags": [
-          "japanese",
-          "veg",
-          "soup"
+          "mexican",
+          "taco"
         ],
         "emoji_tags": [
-          "🇯🇵",
-          "🥦",
-          "🥣"
+          "🇲🇽",
+          "🌮"
         ]
       },
       {
-        "name": "Nattbakad kalvhögrev ”Boeuf Bourguignon” med ragu på brynt svamp, brässerad lök & bacon serveras med potatispuré",
+        "name": "Berras Taverna",
         "category": "KÖTT",
-        "description": "",
+        "description": "Lammfärsbiffar med tzatziki, rosmarin rostad mandelpotatis & tomatsky",
         "price": "130 kr",
         "tags": [],
         "emoji_tags": []
       },
       {
-        "name": "Bakad kolja serveras med västerbottendushess, skaldjurssås och gröna ärtor",
+        "name": "Friterad fisk serveras med rostad klyftpotatis, skagenröra samt citron och örtsallad",
         "category": "FISK",
         "description": "",
         "price": "130 kr",
@@ -67,17 +67,15 @@
         ]
       },
       {
-        "name": "Bulgogi på wokad kyckling med svamp & brynt lök i den klassiska koreanska soyasåsen smaksatt med päron och ingefära serveras med jasminris & hjärtsallad",
+        "name": "Tonkatsu style",
         "category": "THAI",
-        "description": "",
+        "description": "kycklingfile panerad i panko och friteras toppas på jasminris med krämigtägg serveras med tonkatsusås & koriander",
         "price": "130 kr",
         "tags": [
-          "korean",
           "thai",
           "chicken"
         ],
         "emoji_tags": [
-          "🇰🇷",
           "🇹🇭",
           "🐔"
         ]
@@ -115,9 +113,9 @@
         ]
       },
       {
-        "name": "(Burgaren går att få med halloumi)Kooperativets ”BIG MAC” burger högrevsburgare toppad med cheddarost i lyxigt briochebröd, burgardressing, finstrimlad isbergssallad & tärnad lök serveras med frasiga pommes",
+        "name": "(Burgaren går att få med halloumi)UMAMIBURGER 2.0",
         "category": "VÄRLDEN",
-        "description": "",
+        "description": "Hamburgare på högrev toppad med cheddarost i briochebröd medtryffelmajonnäs toppas sen med svampduxell smaksatt med soya samt krispigsallad ochfrasiga parmesanpommes",
         "price": "130 kr",
         "tags": [
           "beef",
@@ -130,32 +128,32 @@
       }
     ],
     "stale": false,
-    "source_week": 48,
-    "fetched_at": "2026-11-26T19:22+01:00",
+    "source_week": 49,
+    "fetched_at": "2026-12-03T05:49+01:00",
     "tags": [
-      "japanese",
-      "korean",
+      "mexican",
       "thai",
       "indian",
       "veg",
       "chicken",
-      "fish",
       "beef",
+      "fish",
       "salad",
       "burger",
+      "taco",
       "soup"
     ],
     "emoji_tags": [
-      "🇯🇵",
-      "🇰🇷",
+      "🇲🇽",
       "🇹🇭",
       "🇮🇳",
       "🥦",
       "🐔",
-      "🐟",
       "🐄",
+      "🐟",
       "🥗",
       "🍔",
+      "🌮",
       "🥣"
     ]
   },
@@ -163,30 +161,24 @@
     "day": "thursday",
     "items": [
       {
-        "name": "CHILI CHICKEN",
+        "name": "BUTTER CHICKEN",
         "category": "",
-        "description": "Kycklingfilé tillagad med chili, masala, rödlök, paprika, vinäger, ingefära och vitlök.",
+        "description": "Kycklinggryta i en aromatisk gräddsås som består av tomat, ost, cashewnötter och.smör.",
         "price": "129 kr",
         "tags": [
-          "indian",
           "chicken"
         ],
         "emoji_tags": [
-          "🇮🇳",
           "🐔"
         ]
       },
       {
-        "name": "BEEF MALAI KORMA",
+        "name": "BEEF SHARABI",
         "category": "",
-        "description": "Oxköttgryta tillagad en gräddsås med tomat, kardemumma, rosvatten och smör.",
+        "description": "Oxköttgryta tillagad med en kryddstark cognacsås gjord på vitlök, ingefära, linser och grön chili.",
         "price": "129 kr",
-        "tags": [
-          "indian"
-        ],
-        "emoji_tags": [
-          "🇮🇳"
-        ]
+        "tags": [],
+        "emoji_tags": []
       },
       {
         "name": "TIKKA MASALA",
@@ -234,7 +226,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-11-26T19:22+01:00",
+    "fetched_at": "2026-12-03T05:49+01:00",
     "tags": [
       "indian",
       "chicken"
@@ -250,7 +242,27 @@
       {
         "name": "",
         "category": "",
-        "description": "Kycklinggryta med ingefära och rosmarin serveras med ris, broccoli och lingon",
+        "description": "Stekt majskyckling serveras med klyftpotatis, brysselkål, gräddsås och lingon",
+        "price": "",
+        "tags": [
+          "beef"
+        ],
+        "emoji_tags": [
+          "🐄"
+        ]
+      },
+      {
+        "name": "",
+        "category": "",
+        "description": "Bakad långafilé serveras med potatispuré med purjolök, rödbetscrudité och saffranssmör",
+        "price": "",
+        "tags": [],
+        "emoji_tags": []
+      },
+      {
+        "name": "",
+        "category": "",
+        "description": "Färskostbakad kyckling serveras med rostade rotfrukter och rödvinssås med rosmarin",
         "price": "",
         "tags": [
           "chicken"
@@ -262,33 +274,7 @@
       {
         "name": "",
         "category": "",
-        "description": "Kolja serveras med potatispuré, sidfläsk, grönkål, och brynt smör",
-        "price": "",
-        "tags": [
-          "fish",
-          "pork"
-        ],
-        "emoji_tags": [
-          "🐟",
-          "🐖"
-        ]
-      },
-      {
-        "name": "",
-        "category": "",
-        "description": "Kyckling serveras med pommes rustik, stuvad grönkål och rödvinsås smaksatt med apelsin",
-        "price": "",
-        "tags": [
-          "chicken"
-        ],
-        "emoji_tags": [
-          "🐔"
-        ]
-      },
-      {
-        "name": "",
-        "category": "",
-        "description": "Saffransmarinerad sej serveras med rotselleripuré, bakad purjolök, pepparrot och hummersås",
+        "description": "lax serveras med saffranskokt potatis, svartkål och fänkålssås",
         "price": "",
         "tags": [
           "fish"
@@ -300,26 +286,24 @@
       {
         "name": "",
         "category": "",
-        "description": "biffgryta serveras med svamp, kanelrostade morötter och saffranskräm",
+        "description": "Gräddig gryta med fläskytterfilé och äpple serveras med potatis och svartvinbärsgelé",
         "price": "",
         "tags": [
-          "beef"
+          "pork",
+          "soup"
         ],
         "emoji_tags": [
-          "🐄"
+          "🐖",
+          "🥣"
         ]
       },
       {
         "name": "",
         "category": "VEG",
-        "description": "tofuwok serveras med ris, rostade mandelflakes och srirachadressing",
+        "description": "Griljerad halloumi serveras med rostade rotfrukter, brysselkål och saffranskräm",
         "price": "195 kr",
-        "tags": [
-          "veg"
-        ],
-        "emoji_tags": [
-          "🥦"
-        ]
+        "tags": [],
+        "emoji_tags": []
       },
       {
         "name": "",
@@ -361,58 +345,34 @@
       }
     ],
     "stale": false,
-    "source_week": 48,
-    "fetched_at": "2026-11-26T19:22+01:00",
+    "source_week": 49,
+    "fetched_at": "2026-12-03T05:49+01:00",
     "tags": [
-      "veg",
+      "beef",
       "chicken",
       "fish",
       "pork",
-      "beef",
       "salad",
-      "burger"
+      "burger",
+      "soup"
     ],
     "emoji_tags": [
-      "🥦",
+      "🐄",
       "🐔",
       "🐟",
       "🐖",
-      "🐄",
       "🥗",
-      "🍔"
+      "🍔",
+      "🥣"
     ]
   },
   "Uni3WorldOfFoodScraper": {
     "day": "thursday",
     "items": [
       {
-        "name": "Spicy chicken noodles",
+        "name": "Saras berömda chili på högrev",
         "category": "Fire",
-        "description": "shanxinudlar, crispy chili oil, wokade grönsaker, sojaglaserat kycklinglår",
-        "price": "132 kr",
-        "tags": [
-          "chicken"
-        ],
-        "emoji_tags": [
-          "🐔"
-        ]
-      },
-      {
-        "name": "Sotad lax",
-        "category": "Water",
-        "description": "kokt kulpotatis, hummersås, dragonolja, endive, inlagd jalapeno, örtsallad",
-        "price": "132 kr",
-        "tags": [
-          "fish"
-        ],
-        "emoji_tags": [
-          "🐟"
-        ]
-      },
-      {
-        "name": "Husmanstorsdag: Bouef bourguignon på högrev",
-        "category": "Metal",
-        "description": "potatispure, rödvinssås, bacon, syltlök, champinjoner, pommes alumettes",
+        "description": "ris, creme fraiche, inlagd jalapeno, riven cheddar",
         "price": "132 kr",
         "tags": [
           "beef"
@@ -422,25 +382,51 @@
         ]
       },
       {
-        "name": "Matvete \"taboulleh\"",
-        "category": "Earth",
-        "description": "grillad halloumi, kikärtscréme, fetaost, granatäpple, babyspenat",
+        "name": "Ångad uer",
+        "category": "Water",
+        "description": "gravad citronmajo, brynt smör, pepparrot, sauterad svartkål, schalottenlök, kokt potatis, dill & gurka",
         "price": "132 kr",
         "tags": [],
         "emoji_tags": []
+      },
+      {
+        "name": "Husmanstorsdag: Biff a la lindström",
+        "category": "Metal",
+        "description": "rostad potatis, örtsmör, haricots vert, stekt ägg, kalvsky",
+        "price": "132 kr",
+        "tags": [
+          "beef"
+        ],
+        "emoji_tags": [
+          "🐄"
+        ]
+      },
+      {
+        "name": "Svart ris",
+        "category": "Earth",
+        "description": "tom yam majonnäs, syrad morot, isad daikon, koriander, rökt tofu, salladslök, picklad röd chili, strimlad rödkål",
+        "price": "132 kr",
+        "tags": [
+          "veg",
+          "salad"
+        ],
+        "emoji_tags": [
+          "🥦",
+          "🥗"
+        ]
       }
     ],
     "stale": false,
-    "fetched_at": "2026-11-26T19:22+01:00",
+    "fetched_at": "2026-12-03T05:49+01:00",
     "tags": [
-      "chicken",
-      "fish",
-      "beef"
+      "veg",
+      "beef",
+      "salad"
     ],
     "emoji_tags": [
-      "🐔",
-      "🐟",
-      "🐄"
+      "🥦",
+      "🐄",
+      "🥗"
     ]
   },
   "MissFScraper": {
@@ -744,7 +730,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-11-26T19:22+01:00",
+    "fetched_at": "2026-12-03T05:49+01:00",
     "tags": [
       "mexican",
       "korean",
@@ -893,7 +879,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-11-26T19:22+01:00",
+    "fetched_at": "2026-12-03T05:49+01:00",
     "tags": [
       "chicken",
       "fish",
@@ -911,21 +897,21 @@
     "day": "thursday",
     "items": [
       {
-        "name": "Veckans: kycklingpasta",
+        "name": "Veckans: Röktlax pasta",
         "category": "Veckans",
-        "description": "Dragonsås – Portabello – Champinjoner – Grana padano – Rucola",
+        "description": "Tagliatelle – Vitvinsås – Spenat – Grana padano",
         "price": "130 kr",
         "tags": [
-          "chicken"
+          "pasta"
         ],
         "emoji_tags": [
-          "🐔"
+          "🍝"
         ]
       },
       {
-        "name": "Vegetarisk Mån-tis:Panerad fetaost",
+        "name": "Vegetarisk Mån-Tis: Cannelloni",
         "category": "Veckans",
-        "description": "Tzatziki – Ratatouille – Rostad potatis – Rucola",
+        "description": "Svamp & färskost – Tryffelsås – Grana padano – Rucola",
         "price": "130 kr",
         "tags": [
           "veg"
@@ -935,12 +921,16 @@
         ]
       },
       {
-        "name": "Ons-Tor: Pannoumistroganoff",
+        "name": "Vegetarisk Ons-Tors: Arancini",
         "category": "Veckans",
-        "description": "Paprika – Persilja – Jasminris",
+        "description": "Tomatsås – Chevrécreme – Rucola",
         "price": "130 kr",
-        "tags": [],
-        "emoji_tags": []
+        "tags": [
+          "veg"
+        ],
+        "emoji_tags": [
+          "🥦"
+        ]
       },
       {
         "name": "Vegetarisk: Fre: Pannoumiburgare",
@@ -969,21 +959,17 @@
         ]
       },
       {
-        "name": "Korean fried Chicken",
+        "name": "Schnitzel",
         "category": "Lunch",
-        "description": "Srirachamayo – Kålsallad – Sesamfrön – Jasminris – Koriander",
+        "description": "Spetskålsallad med sesam – Tonkatsusås – Jasminris – Koriander",
         "price": "130 kr",
-        "tags": [
-          "chicken"
-        ],
-        "emoji_tags": [
-          "🐔"
-        ]
+        "tags": [],
+        "emoji_tags": []
       },
       {
-        "name": "Pankostekt fångst",
+        "name": "Halstrad fångst",
         "category": "Lunch",
-        "description": "Skagenröra – Potatispuré – Löksallad – Citron",
+        "description": "Risotto – Fänkål – Citron – Vitvinssås – Rucola",
         "price": "130 kr",
         "tags": [],
         "emoji_tags": []
@@ -1002,18 +988,20 @@
       }
     ],
     "stale": false,
-    "source_week": 48,
-    "fetched_at": "2026-11-26T19:22+01:00",
+    "source_week": 49,
+    "fetched_at": "2026-12-03T05:49+01:00",
     "tags": [
       "veg",
       "chicken",
       "salad",
+      "pasta",
       "dessert"
     ],
     "emoji_tags": [
       "🥦",
       "🐔",
       "🥗",
+      "🍝",
       "🍰"
     ]
   },
@@ -1336,7 +1324,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-11-26T19:22+01:00",
+    "fetched_at": "2026-12-03T05:49+01:00",
     "tags": [
       "japanese",
       "veg",
@@ -1627,7 +1615,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-11-26T19:22+01:00",
+    "fetched_at": "2026-12-03T05:49+01:00",
     "tags": [
       "japanese",
       "korean",
@@ -1657,9 +1645,9 @@
     "day": "thursday",
     "items": [
       {
-        "name": "TANDOORI CHICKEN TIKKA",
+        "name": "GARLIC TIKKA",
         "category": "",
-        "description": "Kyckingfilé marinerad i lime, yoghurt och tandoori masala. Serveras med tandoorsås.",
+        "description": "Kycklingfilé marinerad i vitlök, ingefära, grön chili, yoghurt och lime. Serveras med tandoorisås.",
         "price": "119 kr, takeaway 114 kr",
         "tags": [
           "indian",
@@ -1671,17 +1659,17 @@
         ]
       },
       {
-        "name": "KOLHAPURI GOSHT",
+        "name": "LAMB HYDERABAD",
         "category": "",
-        "description": "Het lammrätt med svartpeppar, kokosmjölk och koriander.",
+        "description": "Lamm med färsk koriander, mynta och grön chili i kokosmjölk.",
         "price": "119 kr, takeaway 114 kr",
         "tags": [],
         "emoji_tags": []
       },
       {
-        "name": "PANCHRATNA DAL",
+        "name": "DAL TADKA",
         "category": "",
-        "description": "Linsgryta med fem sorters linser. Ordet \"panchratna\" betyder fem juveler.",
+        "description": "Flamberade linser (Toor Dal ellr Arhar Dal) med traditionella indiska kryddor och koriander.",
         "price": "119 kr, takeaway 114 kr",
         "tags": [
           "indian"
@@ -1934,7 +1922,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-11-26T19:22+01:00",
+    "fetched_at": "2026-12-03T05:49+01:00",
     "tags": [
       "indian",
       "veg",
@@ -1954,33 +1942,33 @@
     "day": "thursday",
     "items": [
       {
-        "name": "Pork Panang",
+        "name": "Mushroom- and asparagus stroganoff",
         "category": "Dagens",
-        "description": "roasted peanuts, paprika, fine beans, fried rice",
+        "description": "rice, roasted hazelnuts",
         "price": "124 kr",
-        "tags": [
-          "thai"
-        ],
-        "emoji_tags": [
-          "🇹🇭"
-        ]
+        "tags": [],
+        "emoji_tags": []
       },
       {
-        "name": "Brown butter-poached Haddock",
+        "name": "Breaded schnitzel",
         "category": "Dagens",
-        "description": "celeriac puree, fried kale, caper crumbs",
+        "description": "Café de Paris whipped butter, Potato Salad, Capers, Red wine sauce",
+        "price": "124 kr",
+        "tags": [],
+        "emoji_tags": []
+      },
+      {
+        "name": "Baked haddock",
+        "category": "Dagens",
+        "description": "Potato gratin, Zucchini & blue cheese sauce, Broccoli- and almond salad",
         "price": "124 kr",
         "tags": [],
         "emoji_tags": []
       }
     ],
     "stale": false,
-    "fetched_at": "2026-11-26T19:22+01:00",
-    "tags": [
-      "thai"
-    ],
-    "emoji_tags": [
-      "🇹🇭"
-    ]
+    "fetched_at": "2026-12-03T05:49+01:00",
+    "tags": [],
+    "emoji_tags": []
   }
 }

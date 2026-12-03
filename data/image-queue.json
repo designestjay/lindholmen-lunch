@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02",
+  "generated_at": "2026-12-03",
   "items": [
     {
       "key": "\"marry me\" chicken",
@@ -24,9 +24,9 @@
         "Masala"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-02",
-      "seen_count": 90,
-      "counted_on": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "seen_count": 92,
+      "counted_on": "2026-12-03",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -39,9 +39,9 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-02",
-      "seen_count": 90,
-      "counted_on": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "seen_count": 92,
+      "counted_on": "2026-12-03",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -54,9 +54,9 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-02",
-      "seen_count": 90,
-      "counted_on": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "seen_count": 92,
+      "counted_on": "2026-12-03",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -84,9 +84,9 @@
         "Bistrot"
       ],
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-02",
-      "seen_count": 3,
-      "counted_on": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "seen_count": 4,
+      "counted_on": "2026-12-03",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -129,9 +129,9 @@
         "Cuckoo's Nest"
       ],
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-02",
-      "seen_count": 3,
-      "counted_on": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "seen_count": 4,
+      "counted_on": "2026-12-03",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -197,6 +197,21 @@
       "reason": "no_rule"
     },
     {
+      "key": "beef sharabi",
+      "name": "Beef sharabi",
+      "description": "Oxköttgryta tillagad med en kryddstark cognacsås gjord på vitlök, ingefära, linser och grön chili.",
+      "restaurants": [
+        "Bombay Bistro"
+      ],
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "seen_count": 1,
+      "counted_on": "2026-12-03",
+      "suggestion": "bean-lentil",
+      "confidence": 0.72,
+      "reason": "low_confidence"
+    },
+    {
       "key": "beef stroganoff",
       "name": "Beef stroganoff",
       "description": "gherkins, crispy onion, pickled chili, rice",
@@ -234,9 +249,9 @@
         "Oishii"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-02",
-      "seen_count": 90,
-      "counted_on": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "seen_count": 92,
+      "counted_on": "2026-12-03",
       "suggestion": "sushi-mix",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -249,10 +264,25 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-02",
-      "seen_count": 90,
-      "counted_on": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "seen_count": 92,
+      "counted_on": "2026-12-03",
       "suggestion": "yakitori",
+      "confidence": 0.72,
+      "reason": "low_confidence"
+    },
+    {
+      "key": "berras taverna",
+      "name": "Berras Taverna",
+      "description": "Lammfärsbiffar med tzatziki, rosmarin rostad mandelpotatis & tomatsky",
+      "restaurants": [
+        "Kooperativet"
+      ],
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "seen_count": 1,
+      "counted_on": "2026-12-03",
+      "suggestion": "lamb",
       "confidence": 0.72,
       "reason": "low_confidence"
     },
@@ -369,9 +399,9 @@
         "Bistrot"
       ],
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-02",
-      "seen_count": 3,
-      "counted_on": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "seen_count": 4,
+      "counted_on": "2026-12-03",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -594,9 +624,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-02",
-      "seen_count": 90,
-      "counted_on": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "seen_count": 92,
+      "counted_on": "2026-12-03",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -639,9 +669,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-02",
-      "seen_count": 90,
-      "counted_on": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "seen_count": 92,
+      "counted_on": "2026-12-03",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -654,9 +684,9 @@
         "Bistrot"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-02",
-      "seen_count": 50,
-      "counted_on": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "seen_count": 52,
+      "counted_on": "2026-12-03",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -684,9 +714,9 @@
         "Cuckoo's Nest"
       ],
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-02",
-      "seen_count": 3,
-      "counted_on": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "seen_count": 4,
+      "counted_on": "2026-12-03",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -714,9 +744,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-02",
-      "seen_count": 90,
-      "counted_on": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "seen_count": 92,
+      "counted_on": "2026-12-03",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -789,9 +819,9 @@
         "Bistrot"
       ],
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-18",
-      "seen_count": 1,
-      "counted_on": "2026-11-18",
+      "last_seen": "2026-12-03",
+      "seen_count": 2,
+      "counted_on": "2026-12-03",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -819,9 +849,9 @@
         "Benne Pastabar"
       ],
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-02",
-      "seen_count": 18,
-      "counted_on": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "seen_count": 20,
+      "counted_on": "2026-12-03",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -837,6 +867,21 @@
       "last_seen": "2026-11-19",
       "seen_count": 1,
       "counted_on": "2026-11-19",
+      "suggestion": null,
+      "confidence": 0.0,
+      "reason": "no_rule"
+    },
+    {
+      "key": "husmanstorsdag: biff a la lindström",
+      "name": "Husmanstorsdag: Biff a la lindström",
+      "description": "rostad potatis, örtsmör, haricots vert, stekt ägg, kalvsky",
+      "restaurants": [
+        "Uni3 World of Food"
+      ],
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "seen_count": 1,
+      "counted_on": "2026-12-03",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -984,9 +1029,9 @@
         "Kooperativet"
       ],
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26",
-      "seen_count": 1,
-      "counted_on": "2026-11-26",
+      "last_seen": "2026-12-03",
+      "seen_count": 2,
+      "counted_on": "2026-12-03",
       "suggestion": "naan",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -1014,9 +1059,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-02",
-      "seen_count": 90,
-      "counted_on": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "seen_count": 92,
+      "counted_on": "2026-12-03",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -1029,9 +1074,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-02",
-      "seen_count": 90,
-      "counted_on": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "seen_count": 92,
+      "counted_on": "2026-12-03",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -1044,9 +1089,9 @@
         "Oishii"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-02",
-      "seen_count": 90,
-      "counted_on": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "seen_count": 92,
+      "counted_on": "2026-12-03",
       "suggestion": "sushi-mix",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -1089,9 +1134,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-02",
-      "seen_count": 90,
-      "counted_on": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "seen_count": 92,
+      "counted_on": "2026-12-03",
       "suggestion": "salad-bowl",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -1104,9 +1149,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-02",
-      "seen_count": 90,
-      "counted_on": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "seen_count": 92,
+      "counted_on": "2026-12-03",
       "suggestion": "salad-bowl",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -1224,9 +1269,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-02",
-      "seen_count": 90,
-      "counted_on": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "seen_count": 92,
+      "counted_on": "2026-12-03",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -1284,9 +1329,9 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-02",
-      "seen_count": 90,
-      "counted_on": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "seen_count": 92,
+      "counted_on": "2026-12-03",
       "suggestion": "sushi-mix",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -1359,9 +1404,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-02",
-      "seen_count": 90,
-      "counted_on": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "seen_count": 92,
+      "counted_on": "2026-12-03",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -1389,9 +1434,9 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-02",
-      "seen_count": 90,
-      "counted_on": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "seen_count": 92,
+      "counted_on": "2026-12-03",
       "suggestion": "sushi-mix",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -1457,6 +1502,21 @@
       "reason": "no_rule"
     },
     {
+      "key": "mushroom- and asparagus stroganoff",
+      "name": "Mushroom- and asparagus stroganoff",
+      "description": "rice, roasted hazelnuts",
+      "restaurants": [
+        "Pier 11"
+      ],
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "seen_count": 1,
+      "counted_on": "2026-12-03",
+      "suggestion": null,
+      "confidence": 0.0,
+      "reason": "no_rule"
+    },
+    {
       "key": "myntasås",
       "name": "Myntasås",
       "description": "",
@@ -1509,9 +1569,9 @@
         "Oishii"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-02",
-      "seen_count": 90,
-      "counted_on": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "seen_count": 92,
+      "counted_on": "2026-12-03",
       "suggestion": "salmon",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -1764,9 +1824,9 @@
         "Masala"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-02",
-      "seen_count": 90,
-      "counted_on": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "seen_count": 92,
+      "counted_on": "2026-12-03",
       "suggestion": "lamb",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -1779,9 +1839,9 @@
         "Uni3 World of Food"
       ],
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02",
-      "seen_count": 1,
-      "counted_on": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "seen_count": 2,
+      "counted_on": "2026-12-03",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -1944,9 +2004,9 @@
         "Oishii"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-02",
-      "seen_count": 90,
-      "counted_on": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "seen_count": 92,
+      "counted_on": "2026-12-03",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -1997,6 +2057,21 @@
       "reason": "low_confidence"
     },
     {
+      "key": "svart ris",
+      "name": "Svart ris",
+      "description": "tom yam majonnäs, syrad morot, isad daikon, koriander, rökt tofu, salladslök, picklad röd chili, strimlad rödkål",
+      "restaurants": [
+        "Uni3 World of Food"
+      ],
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "seen_count": 1,
+      "counted_on": "2026-12-03",
+      "suggestion": "tofu-dish",
+      "confidence": 0.72,
+      "reason": "low_confidence"
+    },
+    {
       "key": "swedish cheese",
       "name": "Swedish cheese",
       "description": "Vår himmelskt krämiga ostsås gjord på\n\t\t\t\t\t\t\t\t\tVästerbottensost®, smaksatt med en generös mängd svartpeppar. Toppad med ett crunchy ostkrisp, lagrad hårdost, hackad persilja och nymalen svartpeppar.",
@@ -2042,6 +2117,21 @@
       "reason": "no_rule"
     },
     {
+      "key": "tonkatsu style",
+      "name": "Tonkatsu style",
+      "description": "kycklingfile panerad i panko och friteras toppas på jasminris med krämigtägg serveras med tonkatsusås & koriander",
+      "restaurants": [
+        "Kooperativet"
+      ],
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "seen_count": 1,
+      "counted_on": "2026-12-03",
+      "suggestion": null,
+      "confidence": 0.0,
+      "reason": "no_rule"
+    },
+    {
       "key": "ugnsbakat kalkonbröst serveras med rotfrukter, haricot verts, grönkål och rödvinssås",
       "name": "Ugnsbakat kalkonbröst serveras med rotfrukter, haricot verts, grönkål och rödvinssås",
       "description": "Ugnsbakat kalkonbröst serveras med rotfrukter, haricot verts, grönkål och rödvinssås",
@@ -2064,9 +2154,9 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-02",
-      "seen_count": 90,
-      "counted_on": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "seen_count": 92,
+      "counted_on": "2026-12-03",
       "suggestion": "sushi-mix",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -2110,9 +2200,9 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-02",
-      "seen_count": 90,
-      "counted_on": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "seen_count": 92,
+      "counted_on": "2026-12-03",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -2125,9 +2215,9 @@
         "Oishii"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-02",
-      "seen_count": 90,
-      "counted_on": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "seen_count": 92,
+      "counted_on": "2026-12-03",
       "suggestion": "sushi-mix",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -2185,9 +2275,9 @@
         "Oishii"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-02",
-      "seen_count": 90,
-      "counted_on": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "seen_count": 92,
+      "counted_on": "2026-12-03",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
