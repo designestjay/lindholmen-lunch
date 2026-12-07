@@ -79,8 +79,8 @@
     },
     {
       "date": "2026-12-07",
-      "status": "wrong_week",
-      "reason": "wrong_week"
+      "status": "fresh",
+      "reason": ""
     }
   ],
   "BombayBistroScraper": [
@@ -163,8 +163,8 @@
     },
     {
       "date": "2026-12-07",
-      "status": "wrong_week",
-      "reason": "wrong_week"
+      "status": "fresh",
+      "reason": ""
     }
   ],
   "DistrictOneScraper": [
