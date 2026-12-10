@@ -1,5 +1,11 @@
 {
-  "open": [],
+  "open": [
+    {
+      "title": "Scraper: Kooperativet failing",
+      "body": "Restaurant: Kooperativet\nStatus: static_old\nReason: -\nSource: https://www.kooperativet.se/\nLast fresh date: 2026-12-09\n\nRecent runs:\n- 2026-12-04: missing empty\n- 2026-12-07: fresh\n- 2026-12-08: fresh\n- 2026-12-09: fresh\n- 2026-12-10: static_old",
+      "label": "scraper"
+    }
+  ],
   "comment": [
     {
       "title": "Scraper: District One failing",

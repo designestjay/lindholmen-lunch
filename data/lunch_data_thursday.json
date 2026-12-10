@@ -129,8 +129,7 @@
         ]
       }
     ],
-    "stale": false,
-    "source_week": 50,
+    "stale": true,
     "fetched_at": "2026-12-10T00:23+01:00",
     "tags": [
       "japanese",
@@ -226,7 +225,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-10T00:23+01:00",
+    "fetched_at": "2026-12-10T21:44+01:00",
     "tags": [
       "indian",
       "chicken"
@@ -346,7 +345,7 @@
     ],
     "stale": false,
     "source_week": 50,
-    "fetched_at": "2026-12-10T00:23+01:00",
+    "fetched_at": "2026-12-10T21:44+01:00",
     "tags": [
       "veg",
       "chicken",
@@ -406,27 +405,31 @@
         ]
       },
       {
-        "name": "Saltbakad rotselleri",
+        "name": "Grillad vitkål",
         "category": "Earth",
-        "description": "krispig grönkål, vinägerkokta linser, ceasardressing, kikos, syrad silverlök",
+        "description": "krispig grönkål, vinägerkokta linser, ceasardressing, kikos, syrad silverlök (veganskt alternativ tillgängligt)",
         "price": "132 kr",
         "tags": [
+          "vegan",
           "salad"
         ],
         "emoji_tags": [
+          "🌱",
           "🥗"
         ]
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-10T00:23+01:00",
+    "fetched_at": "2026-12-10T21:44+01:00",
     "tags": [
+      "vegan",
       "chicken",
       "fish",
       "pork",
       "salad"
     ],
     "emoji_tags": [
+      "🌱",
       "🐔",
       "🐟",
       "🐖",
@@ -734,7 +737,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-10T00:23+01:00",
+    "fetched_at": "2026-12-10T21:44+01:00",
     "tags": [
       "mexican",
       "korean",
@@ -883,7 +886,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-10T00:23+01:00",
+    "fetched_at": "2026-12-10T21:44+01:00",
     "tags": [
       "chicken",
       "fish",
@@ -995,7 +998,7 @@
     ],
     "stale": false,
     "source_week": 50,
-    "fetched_at": "2026-12-10T00:23+01:00",
+    "fetched_at": "2026-12-10T21:44+01:00",
     "tags": [
       "indian",
       "veg",
@@ -1332,7 +1335,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-10T00:23+01:00",
+    "fetched_at": "2026-12-10T21:44+01:00",
     "tags": [
       "japanese",
       "veg",
@@ -1623,7 +1626,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-10T00:23+01:00",
+    "fetched_at": "2026-12-10T21:44+01:00",
     "tags": [
       "japanese",
       "korean",
@@ -1920,7 +1923,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-10T00:23+01:00",
+    "fetched_at": "2026-12-10T21:44+01:00",
     "tags": [
       "indian",
       "veg",
@@ -1973,7 +1976,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-10T00:23+01:00",
+    "fetched_at": "2026-12-10T21:44+01:00",
     "tags": [
       "thai",
       "pasta"
