@@ -70,7 +70,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-18T12:07+01:00",
+    "fetched_at": "2026-12-18T14:15+01:00",
     "tags": [
       "indian",
       "chicken"
@@ -188,7 +188,7 @@
     ],
     "stale": false,
     "source_week": 51,
-    "fetched_at": "2026-12-18T12:07+01:00",
+    "fetched_at": "2026-12-18T14:15+01:00",
     "tags": [
       "chicken",
       "fish",
@@ -243,7 +243,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-18T12:07+01:00",
+    "fetched_at": "2026-12-18T14:15+01:00",
     "tags": [
       "chicken",
       "fish",
@@ -556,7 +556,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-18T12:07+01:00",
+    "fetched_at": "2026-12-18T14:15+01:00",
     "tags": [
       "mexican",
       "korean",
@@ -705,7 +705,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-18T12:07+01:00",
+    "fetched_at": "2026-12-18T14:15+01:00",
     "tags": [
       "chicken",
       "fish",
@@ -717,6 +717,110 @@
       "🐟",
       "🍝",
       "🍰"
+    ]
+  },
+  "BistrotScraper": {
+    "day": "friday",
+    "items": [
+      {
+        "name": "Veckans: Isterband",
+        "category": "Veckans",
+        "description": "Dillstuvad potatis – Rödbetor – Kål & äpplesallad",
+        "price": "130 kr",
+        "tags": [],
+        "emoji_tags": []
+      },
+      {
+        "name": "Vegetarisk Mån-tis:Röd curry",
+        "category": "Veckans",
+        "description": "Tofu – Wokade grönsaker – Jasminris – Koriander",
+        "price": "130 kr",
+        "tags": [
+          "veg"
+        ],
+        "emoji_tags": [
+          "🥦"
+        ]
+      },
+      {
+        "name": "Vegetarisk Ons-Tor: Bönchili",
+        "category": "Veckans",
+        "description": "Guacamole – Nachos – Jasminris – Koriander",
+        "price": "130 kr",
+        "tags": [
+          "mexican",
+          "veg",
+          "taco"
+        ],
+        "emoji_tags": [
+          "🇲🇽",
+          "🥦",
+          "🌮"
+        ]
+      },
+      {
+        "name": "Vegetarisk: Fre: Pannoumiburgare",
+        "category": "Veckans",
+        "description": "",
+        "price": "130 kr",
+        "tags": [
+          "veg"
+        ],
+        "emoji_tags": [
+          "🥦"
+        ]
+      },
+      {
+        "name": "Caesarsallad",
+        "category": "Veckans",
+        "description": "Kyckling & Bacon / Räkor – Grana padano – Tomater – Rödlök – Krutonger – Caesardressing",
+        "price": "130 kr",
+        "tags": [
+          "chicken",
+          "salad"
+        ],
+        "emoji_tags": [
+          "🐔",
+          "🥗"
+        ]
+      },
+      {
+        "name": "Pestobakad kyckling",
+        "category": "Lunch",
+        "description": "Rostad paprikasås – Rostad Amandine potatis – Vaxbönor",
+        "price": "130 kr",
+        "tags": [
+          "chicken"
+        ],
+        "emoji_tags": [
+          "🐔"
+        ]
+      },
+      {
+        "name": "Havets Wallenbergare",
+        "category": "Lunch",
+        "description": "Brynt smör – Lingon – Ärtor – Potatispuré",
+        "price": "130 kr",
+        "tags": [],
+        "emoji_tags": []
+      }
+    ],
+    "stale": false,
+    "source_week": 51,
+    "fetched_at": "2026-12-18T14:15+01:00",
+    "tags": [
+      "mexican",
+      "veg",
+      "chicken",
+      "salad",
+      "taco"
+    ],
+    "emoji_tags": [
+      "🇲🇽",
+      "🥦",
+      "🐔",
+      "🥗",
+      "🌮"
     ]
   },
   "OishiiScraper": {
@@ -1038,7 +1142,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-18T12:07+01:00",
+    "fetched_at": "2026-12-18T14:15+01:00",
     "tags": [
       "japanese",
       "veg",
@@ -1329,7 +1433,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-18T12:07+01:00",
+    "fetched_at": "2026-12-18T14:15+01:00",
     "tags": [
       "japanese",
       "korean",
@@ -1634,7 +1738,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-18T12:07+01:00",
+    "fetched_at": "2026-12-18T14:15+01:00",
     "tags": [
       "indian",
       "veg",
@@ -1685,7 +1789,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-18T12:07+01:00",
+    "fetched_at": "2026-12-18T14:15+01:00",
     "tags": [
       "mexican",
       "taco"

@@ -1,11 +1,5 @@
 {
-  "open": [
-    {
-      "title": "Scraper: Bistrot failing",
-      "body": "Restaurant: Bistrot\nStatus: missing\nReason: empty\nSource: https://bistrot.se/\nLast fresh date: 2026-12-17\n\nRecent runs:\n- 2026-12-14: wrong_week wrong_week\n- 2026-12-15: fresh\n- 2026-12-16: fresh\n- 2026-12-17: fresh\n- 2026-12-18: missing empty",
-      "label": "scraper"
-    }
-  ],
+  "open": [],
   "comment": [
     {
       "title": "Scraper: District One failing",
