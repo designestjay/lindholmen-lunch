@@ -541,8 +541,8 @@
     },
     {
       "date": "2026-12-18",
-      "status": "missing",
-      "reason": "empty"
+      "status": "fresh",
+      "reason": ""
     }
   ]
 }

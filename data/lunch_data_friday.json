@@ -70,7 +70,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-18T08:16+01:00",
+    "fetched_at": "2026-12-18T12:07+01:00",
     "tags": [
       "indian",
       "chicken"
@@ -188,7 +188,7 @@
     ],
     "stale": false,
     "source_week": 51,
-    "fetched_at": "2026-12-18T08:16+01:00",
+    "fetched_at": "2026-12-18T12:07+01:00",
     "tags": [
       "chicken",
       "fish",
@@ -202,6 +202,57 @@
       "🐄",
       "🥗",
       "🍔"
+    ]
+  },
+  "Uni3WorldOfFoodScraper": {
+    "day": "friday",
+    "items": [
+      {
+        "name": "Jasminris",
+        "category": "Fire",
+        "description": "glacerad koreanbbq kycklinglår, hoisinmajo, salladskål -chili, sesam, jordnöt (veg option) Jasmine rice, glazed korean bbq chicken thigh, hoisin mayo, napa cabbage, chili, sesame, peanuts (veg option)",
+        "price": "132 kr",
+        "tags": [
+          "chicken",
+          "salad"
+        ],
+        "emoji_tags": [
+          "🐔",
+          "🥗"
+        ]
+      },
+      {
+        "name": "Gräddig fisksoppa",
+        "category": "Water",
+        "description": "bakad sej, rostad rotselleri, rouille, rostad morot, kokt potatis & dillolja Creamy fish soup, baked saithe, roasted celeriac, rouille, roasted carrots, boiled potatoes & dill oil",
+        "price": "132 kr",
+        "tags": [
+          "fish"
+        ],
+        "emoji_tags": [
+          "🐟"
+        ]
+      },
+      {
+        "name": "\"Steak Frites\" grillad ryggbiff",
+        "category": "Metal",
+        "description": "pepparsås, pommes, bakad tomat",
+        "price": "132 kr",
+        "tags": [],
+        "emoji_tags": []
+      }
+    ],
+    "stale": false,
+    "fetched_at": "2026-12-18T12:07+01:00",
+    "tags": [
+      "chicken",
+      "fish",
+      "salad"
+    ],
+    "emoji_tags": [
+      "🐔",
+      "🐟",
+      "🥗"
     ]
   },
   "MissFScraper": {
@@ -505,7 +556,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-18T08:16+01:00",
+    "fetched_at": "2026-12-18T12:07+01:00",
     "tags": [
       "mexican",
       "korean",
@@ -654,7 +705,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-18T08:16+01:00",
+    "fetched_at": "2026-12-18T12:07+01:00",
     "tags": [
       "chicken",
       "fish",
@@ -987,7 +1038,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-18T08:16+01:00",
+    "fetched_at": "2026-12-18T12:07+01:00",
     "tags": [
       "japanese",
       "veg",
@@ -1278,7 +1329,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-18T08:16+01:00",
+    "fetched_at": "2026-12-18T12:07+01:00",
     "tags": [
       "japanese",
       "korean",
@@ -1583,7 +1634,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-18T08:16+01:00",
+    "fetched_at": "2026-12-18T12:07+01:00",
     "tags": [
       "indian",
       "veg",
@@ -1634,7 +1685,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-18T08:16+01:00",
+    "fetched_at": "2026-12-18T12:07+01:00",
     "tags": [
       "mexican",
       "taco"
