@@ -72,7 +72,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-21T08:23+01:00",
+    "fetched_at": "2026-12-21T13:51+01:00",
     "tags": [
       "indian",
       "chicken"
@@ -173,7 +173,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-21T08:23+01:00",
+    "fetched_at": "2026-12-21T13:51+01:00",
     "tags": [
       "chicken",
       "beef",
@@ -218,7 +218,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-21T08:23+01:00",
+    "fetched_at": "2026-12-21T13:51+01:00",
     "tags": [
       "chicken",
       "fish",
@@ -531,7 +531,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-21T08:23+01:00",
+    "fetched_at": "2026-12-21T13:51+01:00",
     "tags": [
       "mexican",
       "korean",
@@ -680,7 +680,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-21T08:23+01:00",
+    "fetched_at": "2026-12-21T13:51+01:00",
     "tags": [
       "chicken",
       "fish",
@@ -692,6 +692,84 @@
       "🐟",
       "🍝",
       "🍰"
+    ]
+  },
+  "BistrotScraper": {
+    "day": "monday",
+    "items": [
+      {
+        "name": "Veckans: Fläskfilé pasta",
+        "category": "Veckans",
+        "description": "Ostsås – Grönsaker – Tortiglioni – Grana padano – Rucola",
+        "price": "130 kr",
+        "tags": [
+          "pork",
+          "pasta"
+        ],
+        "emoji_tags": [
+          "🐖",
+          "🍝"
+        ]
+      },
+      {
+        "name": "Vegetarisk Mån-Tis: Tortellini",
+        "category": "Veckans",
+        "description": "Ostsås – Grönsaker – Grana padano – Rucola",
+        "price": "130 kr",
+        "tags": [
+          "veg"
+        ],
+        "emoji_tags": [
+          "🥦"
+        ]
+      },
+      {
+        "name": "Caesarsallad",
+        "category": "Veckans",
+        "description": "Kyckling & Bacon / Räkor – Grana padano – Tomater – Rödlök – Krutonger – Caesardressing",
+        "price": "130 kr",
+        "tags": [
+          "chicken",
+          "salad"
+        ],
+        "emoji_tags": [
+          "🐔",
+          "🥗"
+        ]
+      },
+      {
+        "name": "Kalvfärsbiff",
+        "category": "Lunch",
+        "description": "Gräddsås – Sirapssauterad Kål – Lingon – Potatispuré",
+        "price": "130 kr",
+        "tags": [],
+        "emoji_tags": []
+      },
+      {
+        "name": "Pocherad fångst",
+        "category": "Lunch",
+        "description": "Bakad morot – Vitvinssås – Dillslungad Amandinepotatis",
+        "price": "130 kr",
+        "tags": [],
+        "emoji_tags": []
+      }
+    ],
+    "stale": false,
+    "source_week": 52,
+    "fetched_at": "2026-12-21T13:51+01:00",
+    "tags": [
+      "veg",
+      "pork",
+      "chicken",
+      "salad",
+      "pasta"
+    ],
+    "emoji_tags": [
+      "🥦",
+      "🐖",
+      "🐔",
+      "🥗",
+      "🍝"
     ]
   },
   "OishiiScraper": {
@@ -1013,7 +1091,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-21T08:23+01:00",
+    "fetched_at": "2026-12-21T13:51+01:00",
     "tags": [
       "japanese",
       "veg",
@@ -1304,7 +1382,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-21T08:23+01:00",
+    "fetched_at": "2026-12-21T13:51+01:00",
     "tags": [
       "japanese",
       "korean",
@@ -1609,7 +1687,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-21T08:23+01:00",
+    "fetched_at": "2026-12-21T13:51+01:00",
     "tags": [
       "indian",
       "veg",
