@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18",
+  "generated_at": "2026-12-21",
   "items": [
     {
       "key": "\"marry me\" chicken",
@@ -24,9 +24,9 @@
         "Masala"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-18",
-      "seen_count": 164,
-      "counted_on": "2026-12-18",
+      "last_seen": "2026-12-21",
+      "seen_count": 165,
+      "counted_on": "2026-12-21",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -39,9 +39,9 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-18",
-      "seen_count": 164,
-      "counted_on": "2026-12-18",
+      "last_seen": "2026-12-21",
+      "seen_count": 165,
+      "counted_on": "2026-12-21",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -54,9 +54,9 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-18",
-      "seen_count": 164,
-      "counted_on": "2026-12-18",
+      "last_seen": "2026-12-21",
+      "seen_count": 165,
+      "counted_on": "2026-12-21",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -257,21 +257,6 @@
       "reason": "low_confidence"
     },
     {
-      "key": "basilikamarinerad kyckling serveras med rostad potatis, tomatsås och friterad aubergine",
-      "name": "basilikamarinerad kyckling serveras med rostad potatis, tomatsås och friterad aubergine",
-      "description": "basilikamarinerad kyckling serveras med rostad potatis, tomatsås och friterad aubergine",
-      "restaurants": [
-        "Cuckoo's Nest"
-      ],
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-20",
-      "seen_count": 5,
-      "counted_on": "2026-11-20",
-      "suggestion": null,
-      "confidence": 0.0,
-      "reason": "no_rule"
-    },
-    {
       "key": "beef bombay special",
       "name": "Beef bombay special",
       "description": "Oxköttgryta med en kryddstark gräddsås.",
@@ -354,9 +339,9 @@
         "Oishii"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-18",
-      "seen_count": 164,
-      "counted_on": "2026-12-18",
+      "last_seen": "2026-12-21",
+      "seen_count": 165,
+      "counted_on": "2026-12-21",
       "suggestion": "sushi-mix",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -369,9 +354,9 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-18",
-      "seen_count": 164,
-      "counted_on": "2026-12-18",
+      "last_seen": "2026-12-21",
+      "seen_count": 165,
+      "counted_on": "2026-12-21",
       "suggestion": "yakitori",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -730,9 +715,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-18",
-      "seen_count": 164,
-      "counted_on": "2026-12-18",
+      "last_seen": "2026-12-21",
+      "seen_count": 165,
+      "counted_on": "2026-12-21",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -760,9 +745,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-18",
-      "seen_count": 164,
-      "counted_on": "2026-12-18",
+      "last_seen": "2026-12-21",
+      "seen_count": 165,
+      "counted_on": "2026-12-21",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -850,24 +835,24 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-18",
-      "seen_count": 164,
-      "counted_on": "2026-12-18",
+      "last_seen": "2026-12-21",
+      "seen_count": 165,
+      "counted_on": "2026-12-21",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
     },
     {
-      "key": "grillad spetskål",
-      "name": "Grillad spetskål",
-      "description": "rotsellerikräm, sandefjordsås, tångrom, dillolja, rostad potatis, saltrostade fröer",
+      "key": "grillad kycklinglår",
+      "name": "Grillad kycklinglår",
+      "description": "rostad potatis, chimichurri, pepparmajonnäs",
       "restaurants": [
         "Uni3 World of Food"
       ],
-      "first_seen": "2026-11-19",
-      "last_seen": "2026-11-20",
-      "seen_count": 2,
-      "counted_on": "2026-11-20",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "seen_count": 1,
+      "counted_on": "2026-12-21",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -970,9 +955,9 @@
         "Benne Pastabar"
       ],
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-18",
-      "seen_count": 92,
-      "counted_on": "2026-12-18",
+      "last_seen": "2026-12-21",
+      "seen_count": 93,
+      "counted_on": "2026-12-21",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -1019,21 +1004,6 @@
       "seen_count": 1,
       "counted_on": "2026-12-04",
       "suggestion": "raita-chutney",
-      "confidence": 0.72,
-      "reason": "low_confidence"
-    },
-    {
-      "key": "högrevsburgare",
-      "name": "Högrevsburgare",
-      "description": "Karamelliserad lök – Krispichilimayo – Pepperjackost – Sallad – Pommes",
-      "restaurants": [
-        "Bistrot"
-      ],
-      "first_seen": "2026-11-13",
-      "last_seen": "2026-11-20",
-      "seen_count": 2,
-      "counted_on": "2026-11-20",
-      "suggestion": "salad-bowl",
       "confidence": 0.72,
       "reason": "low_confidence"
     },
@@ -1225,9 +1195,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-18",
-      "seen_count": 164,
-      "counted_on": "2026-12-18",
+      "last_seen": "2026-12-21",
+      "seen_count": 165,
+      "counted_on": "2026-12-21",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -1240,9 +1210,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-18",
-      "seen_count": 164,
-      "counted_on": "2026-12-18",
+      "last_seen": "2026-12-21",
+      "seen_count": 165,
+      "counted_on": "2026-12-21",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -1255,9 +1225,9 @@
         "Oishii"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-18",
-      "seen_count": 164,
-      "counted_on": "2026-12-18",
+      "last_seen": "2026-12-21",
+      "seen_count": 165,
+      "counted_on": "2026-12-21",
       "suggestion": "sushi-mix",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -1285,9 +1255,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-18",
-      "seen_count": 164,
-      "counted_on": "2026-12-18",
+      "last_seen": "2026-12-21",
+      "seen_count": 165,
+      "counted_on": "2026-12-21",
       "suggestion": "salad-bowl",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -1300,9 +1270,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-18",
-      "seen_count": 164,
-      "counted_on": "2026-12-18",
+      "last_seen": "2026-12-21",
+      "seen_count": 165,
+      "counted_on": "2026-12-21",
       "suggestion": "salad-bowl",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -1366,21 +1336,6 @@
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
-    },
-    {
-      "key": "kålpudding",
-      "name": "Veckans: Kålpudding",
-      "description": "Gräddsås – Lingon – Kokt potatis – Persilja",
-      "restaurants": [
-        "Bistrot"
-      ],
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-20",
-      "seen_count": 5,
-      "counted_on": "2026-11-20",
-      "suggestion": "pasta-cream",
-      "confidence": 0.72,
-      "reason": "low_confidence"
     },
     {
       "key": "lahsuni machili nimbu",
@@ -1465,9 +1420,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-18",
-      "seen_count": 164,
-      "counted_on": "2026-12-18",
+      "last_seen": "2026-12-21",
+      "seen_count": 165,
+      "counted_on": "2026-12-21",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -1525,9 +1480,9 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-18",
-      "seen_count": 164,
-      "counted_on": "2026-12-18",
+      "last_seen": "2026-12-21",
+      "seen_count": 165,
+      "counted_on": "2026-12-21",
       "suggestion": "sushi-mix",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -1615,9 +1570,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-18",
-      "seen_count": 164,
-      "counted_on": "2026-12-18",
+      "last_seen": "2026-12-21",
+      "seen_count": 165,
+      "counted_on": "2026-12-21",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -1630,27 +1585,12 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-18",
-      "seen_count": 164,
-      "counted_on": "2026-12-18",
+      "last_seen": "2026-12-21",
+      "seen_count": 165,
+      "counted_on": "2026-12-21",
       "suggestion": "sushi-mix",
       "confidence": 0.72,
       "reason": "low_confidence"
-    },
-    {
-      "key": "murg do pyaza",
-      "name": "Murg do pyaza",
-      "description": "Kycklingrätt från Hyderabad smaksatt med lök, tomat och husets egen kryddblandning.",
-      "restaurants": [
-        "Masala"
-      ],
-      "first_seen": "2026-11-20",
-      "last_seen": "2026-11-20",
-      "seen_count": 1,
-      "counted_on": "2026-11-20",
-      "suggestion": null,
-      "confidence": 0.0,
-      "reason": "no_rule"
     },
     {
       "key": "mushroom- and asparagus stroganoff",
@@ -1735,9 +1675,9 @@
         "Oishii"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-18",
-      "seen_count": 164,
-      "counted_on": "2026-12-18",
+      "last_seen": "2026-12-21",
+      "seen_count": 165,
+      "counted_on": "2026-12-21",
       "suggestion": "salmon",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -1756,21 +1696,6 @@
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
-    },
-    {
-      "key": "ons-tor: bakad rödbeta",
-      "name": "Ons-Tor: Bakad Rödbeta",
-      "description": "Linser | Solroskärnor | Getostkräm | Blomkålspuré – Brynt smör | Gräslök",
-      "restaurants": [
-        "Bistrot"
-      ],
-      "first_seen": "2026-11-13",
-      "last_seen": "2026-11-20",
-      "seen_count": 30,
-      "counted_on": "2026-11-20",
-      "suggestion": "roasted-cauliflower",
-      "confidence": 0.72,
-      "reason": "low_confidence"
     },
     {
       "key": "ons-tor: pannoumistroganoff",
@@ -1813,21 +1738,6 @@
       "last_seen": "2026-11-24",
       "seen_count": 1,
       "counted_on": "2026-11-24",
-      "suggestion": null,
-      "confidence": 0.0,
-      "reason": "no_rule"
-    },
-    {
-      "key": "ostbakad kyckling serveras med sötpotatispuré, chili- & honungsqrosad brysseklkål och svampsky",
-      "name": "ostbakad kyckling serveras med sötpotatispuré, chili- & honungsqrosad brysseklkål och svampsky",
-      "description": "ostbakad kyckling serveras med sötpotatispuré, chili- & honungsqrosad brysseklkål och svampsky",
-      "restaurants": [
-        "Cuckoo's Nest"
-      ],
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-20",
-      "seen_count": 5,
-      "counted_on": "2026-11-20",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -1903,21 +1813,6 @@
       "last_seen": "2026-11-27",
       "seen_count": 5,
       "counted_on": "2026-11-27",
-      "suggestion": null,
-      "confidence": 0.0,
-      "reason": "no_rule"
-    },
-    {
-      "key": "panerad kummel serveras med kokt potatis, gröna ärtor, räkröra och citron",
-      "name": "panerad kummel serveras med kokt potatis, gröna ärtor, räkröra och citron",
-      "description": "panerad kummel serveras med kokt potatis, gröna ärtor, räkröra och citron",
-      "restaurants": [
-        "Cuckoo's Nest"
-      ],
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-20",
-      "seen_count": 5,
-      "counted_on": "2026-11-20",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -2035,9 +1930,9 @@
         "Masala"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-18",
-      "seen_count": 164,
-      "counted_on": "2026-12-18",
+      "last_seen": "2026-12-21",
+      "seen_count": 165,
+      "counted_on": "2026-12-21",
       "suggestion": "lamb",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -2230,24 +2125,9 @@
         "Oishii"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-18",
-      "seen_count": 164,
-      "counted_on": "2026-12-18",
-      "suggestion": null,
-      "confidence": 0.0,
-      "reason": "no_rule"
-    },
-    {
-      "key": "stekt rimmat fläsk serveras med kokt potatis, haricot verts och löksås",
-      "name": "stekt rimmat fläsk serveras med kokt potatis, haricot verts och löksås",
-      "description": "stekt rimmat fläsk serveras med kokt potatis, haricot verts och löksås",
-      "restaurants": [
-        "Cuckoo's Nest"
-      ],
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-20",
-      "seen_count": 5,
-      "counted_on": "2026-11-20",
+      "last_seen": "2026-12-21",
+      "seen_count": 165,
+      "counted_on": "2026-12-21",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -2350,9 +2230,9 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-18",
-      "seen_count": 164,
-      "counted_on": "2026-12-18",
+      "last_seen": "2026-12-21",
+      "seen_count": 165,
+      "counted_on": "2026-12-21",
       "suggestion": "sushi-mix",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -2411,9 +2291,9 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-18",
-      "seen_count": 164,
-      "counted_on": "2026-12-18",
+      "last_seen": "2026-12-21",
+      "seen_count": 165,
+      "counted_on": "2026-12-21",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -2426,9 +2306,9 @@
         "Oishii"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-18",
-      "seen_count": 164,
-      "counted_on": "2026-12-18",
+      "last_seen": "2026-12-21",
+      "seen_count": 165,
+      "counted_on": "2026-12-21",
       "suggestion": "sushi-mix",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -2501,9 +2381,9 @@
         "Oishii"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-18",
-      "seen_count": 164,
-      "counted_on": "2026-12-18",
+      "last_seen": "2026-12-21",
+      "seen_count": 165,
+      "counted_on": "2026-12-21",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
