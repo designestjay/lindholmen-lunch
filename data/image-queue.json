@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21",
+  "generated_at": "2026-12-22",
   "items": [
     {
       "key": "\"marry me\" chicken",
@@ -24,9 +24,9 @@
         "Masala"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-21",
-      "seen_count": 173,
-      "counted_on": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "seen_count": 175,
+      "counted_on": "2026-12-22",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -39,9 +39,9 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-21",
-      "seen_count": 173,
-      "counted_on": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "seen_count": 175,
+      "counted_on": "2026-12-22",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -54,9 +54,9 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-21",
-      "seen_count": 173,
-      "counted_on": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "seen_count": 175,
+      "counted_on": "2026-12-22",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -122,21 +122,6 @@
       "reason": "no_rule"
     },
     {
-      "key": "baingan mirch masala",
-      "name": "Baingan mirch masala",
-      "description": "En traditionell maträtt med aubergine, paprika, tomat, kryddor, örter och koriander.",
-      "restaurants": [
-        "Masala"
-      ],
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
-      "seen_count": 1,
-      "counted_on": "2026-11-23",
-      "suggestion": null,
-      "confidence": 0.0,
-      "reason": "no_rule"
-    },
-    {
       "key": "bakad kyckling",
       "name": "Bakad kyckling",
       "description": "jasminris, sötsursås, vitlöksbroccoli, koriander, salladslök",
@@ -167,21 +152,6 @@
       "reason": "no_rule"
     },
     {
-      "key": "bakad uer",
-      "name": "Bakad uer",
-      "description": "gubbröra, brynt smör, kokt potatis, ångad blomkål, inlagd blomkål, citron",
-      "restaurants": [
-        "Uni3 World of Food"
-      ],
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
-      "seen_count": 1,
-      "counted_on": "2026-11-23",
-      "suggestion": "roasted-cauliflower",
-      "confidence": 0.72,
-      "reason": "low_confidence"
-    },
-    {
       "key": "bakade rödbetor",
       "name": "Bakade rödbetor",
       "description": "rostad brieost, rostade fröer, honung, vintersallad- linser, krasse & persilja Baked red beets, roasted brie cheese, roasted seeds, honey, winter salad, lentils, cress & parsley",
@@ -210,21 +180,6 @@
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
-    },
-    {
-      "key": "baked haddock",
-      "name": "Baked haddock",
-      "description": "fresh beetroot salsa, Greek style roasted vegetables, green butter sauce",
-      "restaurants": [
-        "Pier 11"
-      ],
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-23",
-      "seen_count": 3,
-      "counted_on": "2026-11-23",
-      "suggestion": "roasted-vegetables",
-      "confidence": 0.72,
-      "reason": "low_confidence"
     },
     {
       "key": "baked mac n cheese “chili cheese”",
@@ -302,21 +257,6 @@
       "reason": "low_confidence"
     },
     {
-      "key": "beef stroganoff",
-      "name": "Beef stroganoff",
-      "description": "gherkins, crispy onion, pickled chili, rice",
-      "restaurants": [
-        "Pier 11"
-      ],
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
-      "seen_count": 1,
-      "counted_on": "2026-11-23",
-      "suggestion": null,
-      "confidence": 0.0,
-      "reason": "no_rule"
-    },
-    {
       "key": "beetroot- and carrot patty",
       "name": "Beetroot- and carrot patty",
       "description": "tabbouleh, roasted sunflower seeds, mint yoghurt",
@@ -339,9 +279,9 @@
         "Oishii"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-21",
-      "seen_count": 173,
-      "counted_on": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "seen_count": 175,
+      "counted_on": "2026-12-22",
       "suggestion": "sushi-mix",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -354,9 +294,9 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-21",
-      "seen_count": 173,
-      "counted_on": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "seen_count": 175,
+      "counted_on": "2026-12-22",
       "suggestion": "yakitori",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -387,21 +327,6 @@
       "last_seen": "2026-12-07",
       "seen_count": 1,
       "counted_on": "2026-12-07",
-      "suggestion": null,
-      "confidence": 0.0,
-      "reason": "no_rule"
-    },
-    {
-      "key": "biffgryta serveras med svamp, kanelrostade morötter och saffranskräm",
-      "name": "biffgryta serveras med svamp, kanelrostade morötter och saffranskräm",
-      "description": "biffgryta serveras med svamp, kanelrostade morötter och saffranskräm",
-      "restaurants": [
-        "Cuckoo's Nest"
-      ],
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
-      "seen_count": 1,
-      "counted_on": "2026-11-23",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -633,21 +558,6 @@
       "reason": "low_confidence"
     },
     {
-      "key": "chicken murg mango",
-      "name": "Chicken murg mango",
-      "description": "Kycklingfilé med färsk koriander, mynta, grön Chil, kokosmjölk och mangopuré.",
-      "restaurants": [
-        "Masala"
-      ],
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
-      "seen_count": 1,
-      "counted_on": "2026-11-23",
-      "suggestion": null,
-      "confidence": 0.0,
-      "reason": "no_rule"
-    },
-    {
       "key": "chicken patiala",
       "name": "Chicken patiala",
       "description": "Tandoorigrilad kycklingfilé med lök, tomat, ingefära och mandeloch cashewnötsås.",
@@ -693,21 +603,6 @@
       "reason": "no_rule"
     },
     {
-      "key": "chili sin carne",
-      "name": "Chili sin carne",
-      "description": "guacamole, salsa fresca, steamed rice, tortilla chips",
-      "restaurants": [
-        "Pier 11"
-      ],
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
-      "seen_count": 1,
-      "counted_on": "2026-11-23",
-      "suggestion": null,
-      "confidence": 0.0,
-      "reason": "no_rule"
-    },
-    {
       "key": "chévre/rödbetor/honung/valnötter/granatäpple",
       "name": "Chévre/rödbetor/honung/valnötter/granatäpple",
       "description": "",
@@ -715,9 +610,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-21",
-      "seen_count": 173,
-      "counted_on": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "seen_count": 175,
+      "counted_on": "2026-12-22",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -745,9 +640,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-21",
-      "seen_count": 173,
-      "counted_on": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "seen_count": 175,
+      "counted_on": "2026-12-22",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -835,9 +730,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-21",
-      "seen_count": 173,
-      "counted_on": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "seen_count": 175,
+      "counted_on": "2026-12-22",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -850,9 +745,9 @@
         "Uni3 World of Food"
       ],
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "seen_count": 1,
-      "counted_on": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "seen_count": 2,
+      "counted_on": "2026-12-22",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -955,9 +850,9 @@
         "Benne Pastabar"
       ],
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-21",
-      "seen_count": 101,
-      "counted_on": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "seen_count": 103,
+      "counted_on": "2026-12-22",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -1051,36 +946,6 @@
       "suggestion": "korean-bbq",
       "confidence": 0.72,
       "reason": "low_confidence"
-    },
-    {
-      "key": "jingha hara",
-      "name": "Jingha hara",
-      "description": "",
-      "restaurants": [
-        "Bombay Bistro"
-      ],
-      "first_seen": "2026-11-13",
-      "last_seen": "2026-11-23",
-      "seen_count": 31,
-      "counted_on": "2026-11-23",
-      "suggestion": null,
-      "confidence": 0.0,
-      "reason": "no_rule"
-    },
-    {
-      "key": "jätteräkor lagat med färsk basilika, champinjoner och koriander i en het kokossås och grädde",
-      "name": "Jätteräkor lagat med färsk basilika, champinjoner och koriander i en het kokossås och grädde.",
-      "description": "Jätteräkor lagat med färsk basilika, champinjoner och koriander i en het kokossås och grädde.",
-      "restaurants": [
-        "Bombay Bistro"
-      ],
-      "first_seen": "2026-11-13",
-      "last_seen": "2026-11-23",
-      "seen_count": 31,
-      "counted_on": "2026-11-23",
-      "suggestion": null,
-      "confidence": 0.0,
-      "reason": "no_rule"
     },
     {
       "key": "kalv wallenbergare med krämig potatispure, rödvinssås smaksatt med bryntsmör & enbär serveras med lingon & gröna ärtor",
@@ -1195,9 +1060,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-21",
-      "seen_count": 173,
-      "counted_on": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "seen_count": 175,
+      "counted_on": "2026-12-22",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -1210,9 +1075,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-21",
-      "seen_count": 173,
-      "counted_on": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "seen_count": 175,
+      "counted_on": "2026-12-22",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -1225,9 +1090,9 @@
         "Oishii"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-21",
-      "seen_count": 173,
-      "counted_on": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "seen_count": 175,
+      "counted_on": "2026-12-22",
       "suggestion": "sushi-mix",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -1255,9 +1120,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-21",
-      "seen_count": 173,
-      "counted_on": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "seen_count": 175,
+      "counted_on": "2026-12-22",
       "suggestion": "salad-bowl",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -1270,9 +1135,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-21",
-      "seen_count": 173,
-      "counted_on": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "seen_count": 175,
+      "counted_on": "2026-12-22",
       "suggestion": "salad-bowl",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -1288,21 +1153,6 @@
       "last_seen": "2026-11-24",
       "seen_count": 1,
       "counted_on": "2026-11-24",
-      "suggestion": null,
-      "confidence": 0.0,
-      "reason": "no_rule"
-    },
-    {
-      "key": "kycklinggryta med ingefära och rosmarin serveras med ris, broccoli och lingon",
-      "name": "Kycklinggryta med ingefära och rosmarin serveras med ris, broccoli och lingon",
-      "description": "Kycklinggryta med ingefära och rosmarin serveras med ris, broccoli och lingon",
-      "restaurants": [
-        "Cuckoo's Nest"
-      ],
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
-      "seen_count": 1,
-      "counted_on": "2026-11-23",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -1375,9 +1225,9 @@
         "Bombay Bistro"
       ],
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24",
-      "seen_count": 1,
-      "counted_on": "2026-11-24",
+      "last_seen": "2026-12-22",
+      "seen_count": 2,
+      "counted_on": "2026-12-22",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -1420,9 +1270,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-21",
-      "seen_count": 173,
-      "counted_on": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "seen_count": 175,
+      "counted_on": "2026-12-22",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -1480,9 +1330,9 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-21",
-      "seen_count": 173,
-      "counted_on": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "seen_count": 175,
+      "counted_on": "2026-12-22",
       "suggestion": "sushi-mix",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -1548,21 +1398,6 @@
       "reason": "low_confidence"
     },
     {
-      "key": "methi malai",
-      "name": "Methi malai",
-      "description": "Kycklinggryta tillagad med bockhornsklöver, fänkålsfrön, korianderfrön, tomat och grädde.",
-      "restaurants": [
-        "Bombay Bistro"
-      ],
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
-      "seen_count": 1,
-      "counted_on": "2026-11-23",
-      "suggestion": null,
-      "confidence": 0.0,
-      "reason": "no_rule"
-    },
-    {
       "key": "mindre ciabbatta av ovan",
       "name": "Mindre ciabbatta av ovan",
       "description": "",
@@ -1570,9 +1405,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-21",
-      "seen_count": 173,
-      "counted_on": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "seen_count": 175,
+      "counted_on": "2026-12-22",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -1585,9 +1420,9 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-21",
-      "seen_count": 173,
-      "counted_on": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "seen_count": 175,
+      "counted_on": "2026-12-22",
       "suggestion": "sushi-mix",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -1675,9 +1510,9 @@
         "Oishii"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-21",
-      "seen_count": 173,
-      "counted_on": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "seen_count": 175,
+      "counted_on": "2026-12-22",
       "suggestion": "salmon",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -1930,9 +1765,9 @@
         "Masala"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-21",
-      "seen_count": 173,
-      "counted_on": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "seen_count": 175,
+      "counted_on": "2026-12-22",
       "suggestion": "lamb",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -2125,9 +1960,9 @@
         "Oishii"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-21",
-      "seen_count": 173,
-      "counted_on": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "seen_count": 175,
+      "counted_on": "2026-12-22",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -2146,21 +1981,6 @@
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
-    },
-    {
-      "key": "stir fried garlic and pepper chicken",
-      "name": "Stir Fried Garlic and Pepper Chicken",
-      "description": "Wokad kyckling i sötsyrlig soyasås med rostad vitlök & peppar med rostad paprika & brynt lök serveras med jasminris rostad lök, sesam  & koriander",
-      "restaurants": [
-        "Kooperativet"
-      ],
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
-      "seen_count": 1,
-      "counted_on": "2026-11-23",
-      "suggestion": "wok",
-      "confidence": 0.72,
-      "reason": "low_confidence"
     },
     {
       "key": "super bowl",
@@ -2193,21 +2013,6 @@
       "reason": "low_confidence"
     },
     {
-      "key": "tiramisu",
-      "name": "Tiramisu",
-      "description": "Krämig tiramisu från Italien, toppad med kakao. (Innehåller alkohol)",
-      "restaurants": [
-        "Benne Pastabar"
-      ],
-      "first_seen": "2026-11-13",
-      "last_seen": "2026-11-23",
-      "seen_count": 29,
-      "counted_on": "2026-11-23",
-      "suggestion": null,
-      "confidence": 0.0,
-      "reason": "no_rule"
-    },
-    {
       "key": "tonkatsu style",
       "name": "Tonkatsu style",
       "description": "kycklingfile panerad i panko och friteras toppas på jasminris med krämigtägg serveras med tonkatsusås & koriander",
@@ -2230,9 +2035,9 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-21",
-      "seen_count": 173,
-      "counted_on": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "seen_count": 175,
+      "counted_on": "2026-12-22",
       "suggestion": "sushi-mix",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -2291,9 +2096,9 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-21",
-      "seen_count": 173,
-      "counted_on": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "seen_count": 175,
+      "counted_on": "2026-12-22",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -2306,9 +2111,9 @@
         "Oishii"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-21",
-      "seen_count": 173,
-      "counted_on": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "seen_count": 175,
+      "counted_on": "2026-12-22",
       "suggestion": "sushi-mix",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -2381,9 +2186,9 @@
         "Oishii"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-21",
-      "seen_count": 173,
-      "counted_on": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "seen_count": 175,
+      "counted_on": "2026-12-22",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
