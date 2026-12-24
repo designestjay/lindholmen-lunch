@@ -125,6 +125,14 @@ def _parse_started(value: str) -> datetime | None:
     return parsed
 
 
+def _stockholm_date(started: datetime | None):
+    """Holiday checks use the job start in Stockholm, or today when none is given."""
+    stockholm = ZoneInfo("Europe/Stockholm")
+    if started is not None:
+        return started.astimezone(stockholm).date()
+    return datetime.now(stockholm).date()
+
+
 def write_github_output(path: str, values: dict[str, str]) -> None:
     if not path:
         return
@@ -154,7 +162,7 @@ def run(
     meta = load_meta(data_dir, day) if day else {}
     started = _parse_started(started_at)
     summary = render_summary(meta, names, schedule, started)
-    holiday = is_holiday(datetime.now(ZoneInfo("Europe/Stockholm")).date())
+    holiday = is_holiday(_stockholm_date(started))
     if holiday:
         summary += "\nHoliday. Health alerts are paused.\n"
     print(summary)
