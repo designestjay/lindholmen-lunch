@@ -1,21 +1,27 @@
 {
-  "open": [],
+  "open": [
+    {
+      "title": "Scraper: Uni3 World of Food failing",
+      "body": "Restaurant: Uni3 World of Food\nStatus: missing\nReason: empty\nSource: https://www.compass-group.se/menuapi/feed/rss/current-week?costNumber=448305&language=sv\nLast fresh date: 2026-12-22\n\nRecent runs:\n- 2026-12-18: fresh\n- 2026-12-21: fresh\n- 2026-12-22: fresh\n- 2026-12-23: missing empty\n- 2026-12-24: missing empty",
+      "label": "scraper"
+    }
+  ],
   "comment": [
     {
       "title": "Scraper: District One failing",
-      "body": "Restaurant: District One\nStatus: missing\nReason: http_404\nSource: https://www.districtone.se/\nLast fresh date: -\n\nRecent runs:\n- 2026-12-17: missing http_404\n- 2026-12-18: missing http_404\n- 2026-12-21: missing http_404\n- 2026-12-22: missing http_404\n- 2026-12-23: missing http_404"
+      "body": "Restaurant: District One\nStatus: missing\nReason: http_404\nSource: https://www.districtone.se/\nLast fresh date: -\n\nRecent runs:\n- 2026-12-18: missing http_404\n- 2026-12-21: missing http_404\n- 2026-12-22: missing http_404\n- 2026-12-23: missing http_404\n- 2026-12-24: missing http_404"
     },
     {
       "title": "Scraper: Kooperativet failing",
-      "body": "Restaurant: Kooperativet\nStatus: missing\nReason: empty\nSource: https://www.kooperativet.se/\nLast fresh date: -\n\nRecent runs:\n- 2026-12-17: missing empty\n- 2026-12-18: missing empty\n- 2026-12-21: missing empty\n- 2026-12-22: missing empty\n- 2026-12-23: missing empty"
+      "body": "Restaurant: Kooperativet\nStatus: missing\nReason: empty\nSource: https://www.kooperativet.se/\nLast fresh date: -\n\nRecent runs:\n- 2026-12-18: missing empty\n- 2026-12-21: missing empty\n- 2026-12-22: missing empty\n- 2026-12-23: missing empty\n- 2026-12-24: missing empty"
     },
     {
       "title": "Scraper: LS Kitchen failing",
-      "body": "Restaurant: LS Kitchen\nStatus: missing\nReason: empty\nSource: https://plateimpact-screen.azurewebsites.net/menu/week/ls-kitchen/c74da2cf-aa1a-4d3a-9ba6-08d5569587a1\nLast fresh date: -\n\nRecent runs:\n- 2026-12-17: missing empty\n- 2026-12-18: missing empty\n- 2026-12-21: missing empty\n- 2026-12-22: missing empty\n- 2026-12-23: missing empty"
+      "body": "Restaurant: LS Kitchen\nStatus: missing\nReason: empty\nSource: https://plateimpact-screen.azurewebsites.net/menu/week/ls-kitchen/c74da2cf-aa1a-4d3a-9ba6-08d5569587a1\nLast fresh date: -\n\nRecent runs:\n- 2026-12-18: missing empty\n- 2026-12-21: missing empty\n- 2026-12-22: missing empty\n- 2026-12-23: missing empty\n- 2026-12-24: missing empty"
     },
     {
       "title": "Scraper: Pier 11 failing",
-      "body": "Restaurant: Pier 11\nStatus: missing\nReason: empty\nSource: https://ericssonbynordrest.se/restaurang/restaurant-pier-11/\nLast fresh date: 2026-12-18\n\nRecent runs:\n- 2026-12-17: fresh\n- 2026-12-18: fresh\n- 2026-12-21: missing empty\n- 2026-12-22: missing empty\n- 2026-12-23: missing empty"
+      "body": "Restaurant: Pier 11\nStatus: missing\nReason: empty\nSource: https://ericssonbynordrest.se/restaurang/restaurant-pier-11/\nLast fresh date: 2026-12-18\n\nRecent runs:\n- 2026-12-18: fresh\n- 2026-12-21: missing empty\n- 2026-12-22: missing empty\n- 2026-12-23: missing empty\n- 2026-12-24: missing empty"
     }
   ],
   "close": []

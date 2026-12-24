@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23",
+  "generated_at": "2026-12-24",
   "items": [
     {
       "key": "\"marry me\" chicken",
@@ -24,9 +24,9 @@
         "Masala"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-23",
-      "seen_count": 191,
-      "counted_on": "2026-12-23",
+      "last_seen": "2026-12-24",
+      "seen_count": 193,
+      "counted_on": "2026-12-24",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -39,9 +39,9 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-23",
-      "seen_count": 191,
-      "counted_on": "2026-12-23",
+      "last_seen": "2026-12-24",
+      "seen_count": 193,
+      "counted_on": "2026-12-24",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -54,9 +54,9 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-23",
-      "seen_count": 191,
-      "counted_on": "2026-12-23",
+      "last_seen": "2026-12-24",
+      "seen_count": 193,
+      "counted_on": "2026-12-24",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -279,9 +279,9 @@
         "Oishii"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-23",
-      "seen_count": 191,
-      "counted_on": "2026-12-23",
+      "last_seen": "2026-12-24",
+      "seen_count": 193,
+      "counted_on": "2026-12-24",
       "suggestion": "sushi-mix",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -294,9 +294,9 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-23",
-      "seen_count": 191,
-      "counted_on": "2026-12-23",
+      "last_seen": "2026-12-24",
+      "seen_count": 193,
+      "counted_on": "2026-12-24",
       "suggestion": "yakitori",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -565,9 +565,9 @@
         "Bombay Bistro"
       ],
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26",
-      "seen_count": 1,
-      "counted_on": "2026-11-26",
+      "last_seen": "2026-12-24",
+      "seen_count": 2,
+      "counted_on": "2026-12-24",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -580,9 +580,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-23",
-      "seen_count": 191,
-      "counted_on": "2026-12-23",
+      "last_seen": "2026-12-24",
+      "seen_count": 193,
+      "counted_on": "2026-12-24",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -610,9 +610,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-23",
-      "seen_count": 191,
-      "counted_on": "2026-12-23",
+      "last_seen": "2026-12-24",
+      "seen_count": 193,
+      "counted_on": "2026-12-24",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -700,9 +700,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-23",
-      "seen_count": 191,
-      "counted_on": "2026-12-23",
+      "last_seen": "2026-12-24",
+      "seen_count": 193,
+      "counted_on": "2026-12-24",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -820,9 +820,9 @@
         "Benne Pastabar"
       ],
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-23",
-      "seen_count": 119,
-      "counted_on": "2026-12-23",
+      "last_seen": "2026-12-24",
+      "seen_count": 121,
+      "counted_on": "2026-12-24",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -970,9 +970,9 @@
         "Masala"
       ],
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26",
-      "seen_count": 1,
-      "counted_on": "2026-11-26",
+      "last_seen": "2026-12-24",
+      "seen_count": 2,
+      "counted_on": "2026-12-24",
       "suggestion": "lamb",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -1030,9 +1030,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-23",
-      "seen_count": 191,
-      "counted_on": "2026-12-23",
+      "last_seen": "2026-12-24",
+      "seen_count": 193,
+      "counted_on": "2026-12-24",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -1045,9 +1045,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-23",
-      "seen_count": 191,
-      "counted_on": "2026-12-23",
+      "last_seen": "2026-12-24",
+      "seen_count": 193,
+      "counted_on": "2026-12-24",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -1060,9 +1060,9 @@
         "Oishii"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-23",
-      "seen_count": 191,
-      "counted_on": "2026-12-23",
+      "last_seen": "2026-12-24",
+      "seen_count": 193,
+      "counted_on": "2026-12-24",
       "suggestion": "sushi-mix",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -1090,9 +1090,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-23",
-      "seen_count": 191,
-      "counted_on": "2026-12-23",
+      "last_seen": "2026-12-24",
+      "seen_count": 193,
+      "counted_on": "2026-12-24",
       "suggestion": "salad-bowl",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -1105,9 +1105,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-23",
-      "seen_count": 191,
-      "counted_on": "2026-12-23",
+      "last_seen": "2026-12-24",
+      "seen_count": 193,
+      "counted_on": "2026-12-24",
       "suggestion": "salad-bowl",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -1225,9 +1225,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-23",
-      "seen_count": 191,
-      "counted_on": "2026-12-23",
+      "last_seen": "2026-12-24",
+      "seen_count": 193,
+      "counted_on": "2026-12-24",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -1285,9 +1285,9 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-23",
-      "seen_count": 191,
-      "counted_on": "2026-12-23",
+      "last_seen": "2026-12-24",
+      "seen_count": 193,
+      "counted_on": "2026-12-24",
       "suggestion": "sushi-mix",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -1360,9 +1360,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-23",
-      "seen_count": 191,
-      "counted_on": "2026-12-23",
+      "last_seen": "2026-12-24",
+      "seen_count": 193,
+      "counted_on": "2026-12-24",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -1375,9 +1375,9 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-23",
-      "seen_count": 191,
-      "counted_on": "2026-12-23",
+      "last_seen": "2026-12-24",
+      "seen_count": 193,
+      "counted_on": "2026-12-24",
       "suggestion": "sushi-mix",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -1465,9 +1465,9 @@
         "Oishii"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-23",
-      "seen_count": 191,
-      "counted_on": "2026-12-23",
+      "last_seen": "2026-12-24",
+      "seen_count": 193,
+      "counted_on": "2026-12-24",
       "suggestion": "salmon",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -1653,21 +1653,6 @@
       "reason": "no_rule"
     },
     {
-      "key": "pulled jackfruit pad thai",
-      "name": "Pulled jackfruit Pad Thai",
-      "description": "Peanuts & lime sauce, Wok vegetables",
-      "restaurants": [
-        "Pier 11"
-      ],
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25",
-      "seen_count": 1,
-      "counted_on": "2026-11-25",
-      "suggestion": "wok",
-      "confidence": 0.72,
-      "reason": "low_confidence"
-    },
-    {
       "key": "quiche på purjolök, broccoli och västerbottensost",
       "name": "Quiche på purjolök, broccoli och västerbottensost",
       "description": "confiterad vitlökscréme, broccolicrudité, pickles Quiche with leeks, broccoli and västerbotten cheese, confited garlic créme, broccoli crudité, pickles",
@@ -1705,9 +1690,9 @@
         "Masala"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-23",
-      "seen_count": 191,
-      "counted_on": "2026-12-23",
+      "last_seen": "2026-12-24",
+      "seen_count": 193,
+      "counted_on": "2026-12-24",
       "suggestion": "lamb",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -1900,9 +1885,9 @@
         "Oishii"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-23",
-      "seen_count": 191,
-      "counted_on": "2026-12-23",
+      "last_seen": "2026-12-24",
+      "seen_count": 193,
+      "counted_on": "2026-12-24",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -1975,9 +1960,9 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-23",
-      "seen_count": 191,
-      "counted_on": "2026-12-23",
+      "last_seen": "2026-12-24",
+      "seen_count": 193,
+      "counted_on": "2026-12-24",
       "suggestion": "sushi-mix",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -2036,9 +2021,9 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-23",
-      "seen_count": 191,
-      "counted_on": "2026-12-23",
+      "last_seen": "2026-12-24",
+      "seen_count": 193,
+      "counted_on": "2026-12-24",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -2051,27 +2036,12 @@
         "Oishii"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-23",
-      "seen_count": 191,
-      "counted_on": "2026-12-23",
+      "last_seen": "2026-12-24",
+      "seen_count": 193,
+      "counted_on": "2026-12-24",
       "suggestion": "sushi-mix",
       "confidence": 0.72,
       "reason": "low_confidence"
-    },
-    {
-      "key": "venison patty",
-      "name": "Venison patty",
-      "description": "truffle-flavoured onion, mashed potatoes, red wine and berry sauce",
-      "restaurants": [
-        "Pier 11"
-      ],
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25",
-      "seen_count": 1,
-      "counted_on": "2026-11-25",
-      "suggestion": null,
-      "confidence": 0.0,
-      "reason": "no_rule"
     },
     {
       "key": "viltfärsbiff",
@@ -2126,9 +2096,9 @@
         "Oishii"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-23",
-      "seen_count": 191,
-      "counted_on": "2026-12-23",
+      "last_seen": "2026-12-24",
+      "seen_count": 193,
+      "counted_on": "2026-12-24",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
