@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24",
+  "generated_at": "2026-12-25",
   "items": [
     {
       "key": "\"marry me\" chicken",
@@ -24,9 +24,9 @@
         "Masala"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-24",
-      "seen_count": 193,
-      "counted_on": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "seen_count": 195,
+      "counted_on": "2026-12-25",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -39,9 +39,9 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-24",
-      "seen_count": 193,
-      "counted_on": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "seen_count": 195,
+      "counted_on": "2026-12-25",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -54,9 +54,9 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-24",
-      "seen_count": 193,
-      "counted_on": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "seen_count": 195,
+      "counted_on": "2026-12-25",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -279,9 +279,9 @@
         "Oishii"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-24",
-      "seen_count": 193,
-      "counted_on": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "seen_count": 195,
+      "counted_on": "2026-12-25",
       "suggestion": "sushi-mix",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -294,9 +294,9 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-24",
-      "seen_count": 193,
-      "counted_on": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "seen_count": 195,
+      "counted_on": "2026-12-25",
       "suggestion": "yakitori",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -580,9 +580,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-24",
-      "seen_count": 193,
-      "counted_on": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "seen_count": 195,
+      "counted_on": "2026-12-25",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -610,9 +610,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-24",
-      "seen_count": 193,
-      "counted_on": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "seen_count": 195,
+      "counted_on": "2026-12-25",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -685,9 +685,9 @@
         "Bombay Bistro"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-27",
-      "seen_count": 1,
-      "counted_on": "2026-11-27",
+      "last_seen": "2026-12-25",
+      "seen_count": 2,
+      "counted_on": "2026-12-25",
       "suggestion": "tandoori",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -700,9 +700,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-24",
-      "seen_count": 193,
-      "counted_on": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "seen_count": 195,
+      "counted_on": "2026-12-25",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -820,9 +820,9 @@
         "Benne Pastabar"
       ],
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-24",
-      "seen_count": 121,
-      "counted_on": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "seen_count": 123,
+      "counted_on": "2026-12-25",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -1030,9 +1030,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-24",
-      "seen_count": 193,
-      "counted_on": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "seen_count": 195,
+      "counted_on": "2026-12-25",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -1045,9 +1045,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-24",
-      "seen_count": 193,
-      "counted_on": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "seen_count": 195,
+      "counted_on": "2026-12-25",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -1060,9 +1060,9 @@
         "Oishii"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-24",
-      "seen_count": 193,
-      "counted_on": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "seen_count": 195,
+      "counted_on": "2026-12-25",
       "suggestion": "sushi-mix",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -1090,9 +1090,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-24",
-      "seen_count": 193,
-      "counted_on": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "seen_count": 195,
+      "counted_on": "2026-12-25",
       "suggestion": "salad-bowl",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -1105,9 +1105,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-24",
-      "seen_count": 193,
-      "counted_on": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "seen_count": 195,
+      "counted_on": "2026-12-25",
       "suggestion": "salad-bowl",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -1225,9 +1225,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-24",
-      "seen_count": 193,
-      "counted_on": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "seen_count": 195,
+      "counted_on": "2026-12-25",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -1270,9 +1270,9 @@
         "Masala"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-27",
-      "seen_count": 1,
-      "counted_on": "2026-11-27",
+      "last_seen": "2026-12-25",
+      "seen_count": 2,
+      "counted_on": "2026-12-25",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -1285,9 +1285,9 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-24",
-      "seen_count": 193,
-      "counted_on": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "seen_count": 195,
+      "counted_on": "2026-12-25",
       "suggestion": "sushi-mix",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -1360,9 +1360,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-24",
-      "seen_count": 193,
-      "counted_on": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "seen_count": 195,
+      "counted_on": "2026-12-25",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -1375,9 +1375,9 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-24",
-      "seen_count": 193,
-      "counted_on": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "seen_count": 195,
+      "counted_on": "2026-12-25",
       "suggestion": "sushi-mix",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -1465,9 +1465,9 @@
         "Oishii"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-24",
-      "seen_count": 193,
-      "counted_on": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "seen_count": 195,
+      "counted_on": "2026-12-25",
       "suggestion": "salmon",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -1593,21 +1593,6 @@
       "reason": "no_rule"
     },
     {
-      "key": "pankostekt fångst",
-      "name": "Pankostekt fångst",
-      "description": "Skagenröra – Potatispuré – Löksallad – Citron",
-      "restaurants": [
-        "Bistrot"
-      ],
-      "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26",
-      "seen_count": 1,
-      "counted_on": "2026-11-26",
-      "suggestion": null,
-      "confidence": 0.0,
-      "reason": "no_rule"
-    },
-    {
       "key": "pommes anna",
       "name": "Pommes Anna",
       "description": "bakad fisk, vitvinssås, svartpepparolja, kräm på rostad vitlök och palsternacka, romansallad, krasse, riven lagrad hårdost",
@@ -1690,9 +1675,9 @@
         "Masala"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-24",
-      "seen_count": 193,
-      "counted_on": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "seen_count": 195,
+      "counted_on": "2026-12-25",
       "suggestion": "lamb",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -1818,21 +1803,6 @@
       "reason": "low_confidence"
     },
     {
-      "key": "spicy chicken noodles",
-      "name": "Spicy chicken noodles",
-      "description": "shanxinudlar, crispy chili oil, wokade grönsaker, sojaglaserat kycklinglår",
-      "restaurants": [
-        "Uni3 World of Food"
-      ],
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-11-26",
-      "seen_count": 2,
-      "counted_on": "2026-11-26",
-      "suggestion": "wok",
-      "confidence": 0.72,
-      "reason": "low_confidence"
-    },
-    {
       "key": "spicy sichuan noodles",
       "name": "Spicy sichuan noodles",
       "description": "shanxinudlar, rå chili, koriander, rostad lök, \"malakryddad\" millow (vegan)",
@@ -1885,9 +1855,9 @@
         "Oishii"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-24",
-      "seen_count": 193,
-      "counted_on": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "seen_count": 195,
+      "counted_on": "2026-12-25",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -1960,9 +1930,9 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-24",
-      "seen_count": 193,
-      "counted_on": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "seen_count": 195,
+      "counted_on": "2026-12-25",
       "suggestion": "sushi-mix",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -2021,9 +1991,9 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-24",
-      "seen_count": 193,
-      "counted_on": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "seen_count": 195,
+      "counted_on": "2026-12-25",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -2036,9 +2006,9 @@
         "Oishii"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-24",
-      "seen_count": 193,
-      "counted_on": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "seen_count": 195,
+      "counted_on": "2026-12-25",
       "suggestion": "sushi-mix",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -2096,9 +2066,9 @@
         "Oishii"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-24",
-      "seen_count": 193,
-      "counted_on": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "seen_count": 195,
+      "counted_on": "2026-12-25",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
