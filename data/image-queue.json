@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25",
+  "generated_at": "2026-12-28",
   "items": [
     {
       "key": "\"marry me\" chicken",
@@ -24,9 +24,9 @@
         "Masala"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-25",
-      "seen_count": 195,
-      "counted_on": "2026-12-25",
+      "last_seen": "2026-12-28",
+      "seen_count": 196,
+      "counted_on": "2026-12-28",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -39,9 +39,9 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-25",
-      "seen_count": 195,
-      "counted_on": "2026-12-25",
+      "last_seen": "2026-12-28",
+      "seen_count": 196,
+      "counted_on": "2026-12-28",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -54,9 +54,9 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-25",
-      "seen_count": 195,
-      "counted_on": "2026-12-25",
+      "last_seen": "2026-12-28",
+      "seen_count": 196,
+      "counted_on": "2026-12-28",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -279,9 +279,9 @@
         "Oishii"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-25",
-      "seen_count": 195,
-      "counted_on": "2026-12-25",
+      "last_seen": "2026-12-28",
+      "seen_count": 196,
+      "counted_on": "2026-12-28",
       "suggestion": "sushi-mix",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -294,9 +294,9 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-25",
-      "seen_count": 195,
-      "counted_on": "2026-12-25",
+      "last_seen": "2026-12-28",
+      "seen_count": 196,
+      "counted_on": "2026-12-28",
       "suggestion": "yakitori",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -580,24 +580,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-25",
-      "seen_count": 195,
-      "counted_on": "2026-12-25",
-      "suggestion": null,
-      "confidence": 0.0,
-      "reason": "no_rule"
-    },
-    {
-      "key": "coq au vin chicken fillet",
-      "name": "Coq au vin chicken fillet",
-      "description": "potato puree, butter tossed haricots verts",
-      "restaurants": [
-        "Pier 11"
-      ],
-      "first_seen": "2026-11-27",
-      "last_seen": "2026-11-27",
-      "seen_count": 1,
-      "counted_on": "2026-11-27",
+      "last_seen": "2026-12-28",
+      "seen_count": 196,
+      "counted_on": "2026-12-28",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -610,9 +595,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-25",
-      "seen_count": 195,
-      "counted_on": "2026-12-25",
+      "last_seen": "2026-12-28",
+      "seen_count": 196,
+      "counted_on": "2026-12-28",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -700,9 +685,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-25",
-      "seen_count": 195,
-      "counted_on": "2026-12-25",
+      "last_seen": "2026-12-28",
+      "seen_count": 196,
+      "counted_on": "2026-12-28",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -748,21 +733,6 @@
       "last_seen": "2026-12-08",
       "seen_count": 3,
       "counted_on": "2026-12-08",
-      "suggestion": null,
-      "confidence": 0.0,
-      "reason": "no_rule"
-    },
-    {
-      "key": "gräddig räkpasta",
-      "name": "Gräddig räkpasta",
-      "description": "vitlöksstekta vannameiräkor, citronzest, chili, persilja, pangratatto",
-      "restaurants": [
-        "Uni3 World of Food"
-      ],
-      "first_seen": "2026-11-27",
-      "last_seen": "2026-11-27",
-      "seen_count": 1,
-      "counted_on": "2026-11-27",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -820,9 +790,9 @@
         "Benne Pastabar"
       ],
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-25",
-      "seen_count": 123,
-      "counted_on": "2026-12-25",
+      "last_seen": "2026-12-28",
+      "seen_count": 124,
+      "counted_on": "2026-12-28",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -1030,9 +1000,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-25",
-      "seen_count": 195,
-      "counted_on": "2026-12-25",
+      "last_seen": "2026-12-28",
+      "seen_count": 196,
+      "counted_on": "2026-12-28",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -1045,9 +1015,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-25",
-      "seen_count": 195,
-      "counted_on": "2026-12-25",
+      "last_seen": "2026-12-28",
+      "seen_count": 196,
+      "counted_on": "2026-12-28",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -1060,27 +1030,12 @@
         "Oishii"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-25",
-      "seen_count": 195,
-      "counted_on": "2026-12-25",
+      "last_seen": "2026-12-28",
+      "seen_count": 196,
+      "counted_on": "2026-12-28",
       "suggestion": "sushi-mix",
       "confidence": 0.72,
       "reason": "low_confidence"
-    },
-    {
-      "key": "kyckling serveras med pommes rustik, stuvad grönkål och rödvinsås smaksatt med apelsin",
-      "name": "Kyckling serveras med pommes rustik, stuvad grönkål och rödvinsås smaksatt med apelsin",
-      "description": "Kyckling serveras med pommes rustik, stuvad grönkål och rödvinsås smaksatt med apelsin",
-      "restaurants": [
-        "Cuckoo's Nest"
-      ],
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-27",
-      "seen_count": 5,
-      "counted_on": "2026-11-27",
-      "suggestion": null,
-      "confidence": 0.0,
-      "reason": "no_rule"
     },
     {
       "key": "kyckling/ mozzarella/ ruccola / mangoraja",
@@ -1090,9 +1045,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-25",
-      "seen_count": 195,
-      "counted_on": "2026-12-25",
+      "last_seen": "2026-12-28",
+      "seen_count": 196,
+      "counted_on": "2026-12-28",
       "suggestion": "salad-bowl",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -1105,27 +1060,12 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-25",
-      "seen_count": 195,
-      "counted_on": "2026-12-25",
+      "last_seen": "2026-12-28",
+      "seen_count": 196,
+      "counted_on": "2026-12-28",
       "suggestion": "salad-bowl",
       "confidence": 0.72,
       "reason": "low_confidence"
-    },
-    {
-      "key": "kycklingpasta",
-      "name": "Veckans: kycklingpasta",
-      "description": "Dragonsås – Portabello – Champinjoner – Grana padano – Rucola",
-      "restaurants": [
-        "Bistrot"
-      ],
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-27",
-      "seen_count": 5,
-      "counted_on": "2026-11-27",
-      "suggestion": null,
-      "confidence": 0.0,
-      "reason": "no_rule"
     },
     {
       "key": "kycklingschnitzel serveras med paprikarostad klyftpotatis, bellaverde broccoli och saffransaioli",
@@ -1225,9 +1165,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-25",
-      "seen_count": 195,
-      "counted_on": "2026-12-25",
+      "last_seen": "2026-12-28",
+      "seen_count": 196,
+      "counted_on": "2026-12-28",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -1285,9 +1225,9 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-25",
-      "seen_count": 195,
-      "counted_on": "2026-12-25",
+      "last_seen": "2026-12-28",
+      "seen_count": 196,
+      "counted_on": "2026-12-28",
       "suggestion": "sushi-mix",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -1323,21 +1263,6 @@
       "reason": "no_rule"
     },
     {
-      "key": "matvete \"taboulleh\"",
-      "name": "Matvete \"taboulleh\"",
-      "description": "grillad halloumi, kikärtscréme, fetaost, granatäpple, babyspenat",
-      "restaurants": [
-        "Uni3 World of Food"
-      ],
-      "first_seen": "2026-11-26",
-      "last_seen": "2026-11-27",
-      "seen_count": 2,
-      "counted_on": "2026-11-27",
-      "suggestion": "halloumi-dish",
-      "confidence": 0.72,
-      "reason": "low_confidence"
-    },
-    {
       "key": "meen moilee",
       "name": "Meen moilee",
       "description": "Marinerad och Grillad laxflé med senapsfrö, lök, kumminpulver och kokosmjölk.",
@@ -1360,9 +1285,9 @@
         "Miss F"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-25",
-      "seen_count": 195,
-      "counted_on": "2026-12-25",
+      "last_seen": "2026-12-28",
+      "seen_count": 196,
+      "counted_on": "2026-12-28",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -1375,9 +1300,9 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-25",
-      "seen_count": 195,
-      "counted_on": "2026-12-25",
+      "last_seen": "2026-12-28",
+      "seen_count": 196,
+      "counted_on": "2026-12-28",
       "suggestion": "sushi-mix",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -1420,9 +1345,9 @@
         "Bombay Bistro"
       ],
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
-      "seen_count": 1,
-      "counted_on": "2026-11-30",
+      "last_seen": "2026-12-28",
+      "seen_count": 2,
+      "counted_on": "2026-12-28",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -1465,42 +1390,12 @@
         "Oishii"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-25",
-      "seen_count": 195,
-      "counted_on": "2026-12-25",
+      "last_seen": "2026-12-28",
+      "seen_count": 196,
+      "counted_on": "2026-12-28",
       "suggestion": "salmon",
       "confidence": 0.72,
       "reason": "low_confidence"
-    },
-    {
-      "key": "nötfärsbiff",
-      "name": "Nötfärsbiff",
-      "description": "Café de parissås – Potatisgratäng – Bakad tomat",
-      "restaurants": [
-        "Bistrot"
-      ],
-      "first_seen": "2026-11-27",
-      "last_seen": "2026-11-27",
-      "seen_count": 1,
-      "counted_on": "2026-11-27",
-      "suggestion": null,
-      "confidence": 0.0,
-      "reason": "no_rule"
-    },
-    {
-      "key": "ons-tor: pannoumistroganoff",
-      "name": "Ons-Tor: Pannoumistroganoff",
-      "description": "Paprika – Persilja – Jasminris",
-      "restaurants": [
-        "Bistrot"
-      ],
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-27",
-      "seen_count": 5,
-      "counted_on": "2026-11-27",
-      "suggestion": null,
-      "confidence": 0.0,
-      "reason": "no_rule"
     },
     {
       "key": "onsdagsschnitzeln",
@@ -1576,21 +1471,6 @@
       "suggestion": "grain-salad",
       "confidence": 0.72,
       "reason": "low_confidence"
-    },
-    {
-      "key": "panerad fetaost",
-      "name": "Vegetarisk Mån-tis:Panerad fetaost",
-      "description": "Tzatziki – Ratatouille – Rostad potatis – Rucola",
-      "restaurants": [
-        "Bistrot"
-      ],
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-27",
-      "seen_count": 5,
-      "counted_on": "2026-11-27",
-      "suggestion": null,
-      "confidence": 0.0,
-      "reason": "no_rule"
     },
     {
       "key": "pommes anna",
@@ -1675,9 +1555,9 @@
         "Masala"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-25",
-      "seen_count": 195,
-      "counted_on": "2026-12-25",
+      "last_seen": "2026-12-28",
+      "seen_count": 196,
+      "counted_on": "2026-12-28",
       "suggestion": "lamb",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -1855,9 +1735,9 @@
         "Oishii"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-25",
-      "seen_count": 195,
-      "counted_on": "2026-12-25",
+      "last_seen": "2026-12-28",
+      "seen_count": 196,
+      "counted_on": "2026-12-28",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -1930,9 +1810,9 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-25",
-      "seen_count": 195,
-      "counted_on": "2026-12-25",
+      "last_seen": "2026-12-28",
+      "seen_count": 196,
+      "counted_on": "2026-12-28",
       "suggestion": "sushi-mix",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -1991,9 +1871,9 @@
         "Encounter Asian"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-25",
-      "seen_count": 195,
-      "counted_on": "2026-12-25",
+      "last_seen": "2026-12-28",
+      "seen_count": 196,
+      "counted_on": "2026-12-28",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"
@@ -2006,9 +1886,9 @@
         "Oishii"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-25",
-      "seen_count": 195,
-      "counted_on": "2026-12-25",
+      "last_seen": "2026-12-28",
+      "seen_count": 196,
+      "counted_on": "2026-12-28",
       "suggestion": "sushi-mix",
       "confidence": 0.72,
       "reason": "low_confidence"
@@ -2044,6 +1924,21 @@
       "reason": "no_rule"
     },
     {
+      "key": "wallenbergare",
+      "name": "Wallenbergare",
+      "description": "Brynt smör – Lingon – Ärtor – Potatispuré",
+      "restaurants": [
+        "Bistrot"
+      ],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "seen_count": 1,
+      "counted_on": "2026-12-28",
+      "suggestion": null,
+      "confidence": 0.0,
+      "reason": "no_rule"
+    },
+    {
       "key": "wild garlic (ramslök) infused cod",
       "name": "Wild garlic (ramslök) infused Cod",
       "description": "Steamed potatoes, Lettuce fricassee",
@@ -2066,9 +1961,9 @@
         "Oishii"
       ],
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-25",
-      "seen_count": 195,
-      "counted_on": "2026-12-25",
+      "last_seen": "2026-12-28",
+      "seen_count": 196,
+      "counted_on": "2026-12-28",
       "suggestion": null,
       "confidence": 0.0,
       "reason": "no_rule"

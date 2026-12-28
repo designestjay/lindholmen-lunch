@@ -3,9 +3,17 @@
     "day": "monday",
     "items": [
       {
-        "name": "METHI MALAI",
+        "name": "MÅNDAG",
         "category": "",
-        "description": "Kycklinggryta tillagad med bockhornsklöver, fänkålsfrön, korianderfrön, tomat och grädde.",
+        "description": "MÅNDAG",
+        "price": "129 kr",
+        "tags": [],
+        "emoji_tags": []
+      },
+      {
+        "name": "PALAK MURGH",
+        "category": "",
+        "description": "Kycklinggryta tillagad med spent, bockhornsklöver och vitlök.",
         "price": "129 kr",
         "tags": [
           "chicken"
@@ -15,9 +23,9 @@
         ]
       },
       {
-        "name": "LAMM VINDALOO",
+        "name": "LAMM TIKKA MASALA",
         "category": "",
-        "description": "Lammköttgryta gjord av ingefära, kanel, röd chili, brun socker, curryblad och rödvin.",
+        "description": "Lammkött bräserad i kokos, grädde, paprika, tomat och spiskummin.",
         "price": "129 kr",
         "tags": [
           "indian"
@@ -72,7 +80,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-21T18:51+01:00",
+    "fetched_at": "2026-12-28T08:24+01:00",
     "tags": [
       "indian",
       "chicken"
@@ -173,7 +181,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-21T18:51+01:00",
+    "fetched_at": "2026-12-28T08:24+01:00",
     "tags": [
       "chicken",
       "beef",
@@ -185,49 +193,6 @@
       "🐄",
       "🥗",
       "🍔"
-    ]
-  },
-  "Uni3WorldOfFoodScraper": {
-    "day": "monday",
-    "items": [
-      {
-        "name": "Grillad kycklinglår",
-        "category": "Metal",
-        "description": "rostad potatis, chimichurri, pepparmajonnäs",
-        "price": "132 kr",
-        "tags": [
-          "chicken"
-        ],
-        "emoji_tags": [
-          "🐔"
-        ]
-      },
-      {
-        "name": "Pokebowl",
-        "category": "Earth",
-        "description": "marinerad tonfisk, chilimajonnäs, rainbow greens, limevinägrett, jordnöt (veg option: tofu)",
-        "price": "132 kr",
-        "tags": [
-          "fish",
-          "salad"
-        ],
-        "emoji_tags": [
-          "🐟",
-          "🥗"
-        ]
-      }
-    ],
-    "stale": false,
-    "fetched_at": "2026-12-21T18:51+01:00",
-    "tags": [
-      "chicken",
-      "fish",
-      "salad"
-    ],
-    "emoji_tags": [
-      "🐔",
-      "🐟",
-      "🥗"
     ]
   },
   "MissFScraper": {
@@ -531,7 +496,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-21T18:51+01:00",
+    "fetched_at": "2026-12-28T08:24+01:00",
     "tags": [
       "mexican",
       "korean",
@@ -680,7 +645,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-21T18:51+01:00",
+    "fetched_at": "2026-12-28T08:24+01:00",
     "tags": [
       "chicken",
       "fish",
@@ -698,23 +663,9 @@
     "day": "monday",
     "items": [
       {
-        "name": "Veckans: Fläskfilé pasta",
+        "name": "Vegetarisk Mån-tors: Korean blomkål",
         "category": "Veckans",
-        "description": "Ostsås – Grönsaker – Tortiglioni – Grana padano – Rucola",
-        "price": "130 kr",
-        "tags": [
-          "pork",
-          "pasta"
-        ],
-        "emoji_tags": [
-          "🐖",
-          "🍝"
-        ]
-      },
-      {
-        "name": "Vegetarisk Mån-Tis: Tortellini",
-        "category": "Veckans",
-        "description": "Ostsås – Grönsaker – Grana padano – Rucola",
+        "description": "Kålsallad – Srirachamajonnäs – Jasminris – Koriander",
         "price": "130 kr",
         "tags": [
           "veg"
@@ -738,38 +689,40 @@
         ]
       },
       {
-        "name": "Kalvfärsbiff",
+        "name": "Wallenbergare",
         "category": "Lunch",
-        "description": "Gräddsås – Sirapssauterad Kål – Lingon – Potatispuré",
+        "description": "Brynt smör – Lingon – Ärtor – Potatispuré",
         "price": "130 kr",
         "tags": [],
         "emoji_tags": []
       },
       {
-        "name": "Pocherad fångst",
+        "name": "Pocherad Kolja",
         "category": "Lunch",
-        "description": "Bakad morot – Vitvinssås – Dillslungad Amandinepotatis",
+        "description": "Rödbetor – Kapris – Brynt smör – Dillkokt potatis",
         "price": "130 kr",
-        "tags": [],
-        "emoji_tags": []
+        "tags": [
+          "fish"
+        ],
+        "emoji_tags": [
+          "🐟"
+        ]
       }
     ],
     "stale": false,
-    "source_week": 52,
-    "fetched_at": "2026-12-21T18:51+01:00",
+    "source_week": 53,
+    "fetched_at": "2026-12-28T08:24+01:00",
     "tags": [
       "veg",
-      "pork",
       "chicken",
-      "salad",
-      "pasta"
+      "fish",
+      "salad"
     ],
     "emoji_tags": [
       "🥦",
-      "🐖",
       "🐔",
-      "🥗",
-      "🍝"
+      "🐟",
+      "🥗"
     ]
   },
   "OishiiScraper": {
@@ -1091,7 +1044,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-21T18:51+01:00",
+    "fetched_at": "2026-12-28T08:24+01:00",
     "tags": [
       "japanese",
       "veg",
@@ -1382,7 +1335,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-21T18:51+01:00",
+    "fetched_at": "2026-12-28T08:24+01:00",
     "tags": [
       "japanese",
       "korean",
@@ -1412,9 +1365,9 @@
     "day": "monday",
     "items": [
       {
-        "name": "CHICKEN MURG MANGO",
+        "name": "MURG LUCKNOWI",
         "category": "",
-        "description": "Kycklingfilé med färsk koriander, mynta, grön Chil, kokosmjölk och mangopuré.",
+        "description": "Kycklingfilé tlagad med lök, tomat, ingefära, CN, kewra, rosenvatten och koriander",
         "price": "119 kr, takeaway 114 kr",
         "tags": [
           "chicken"
@@ -1424,17 +1377,21 @@
         ]
       },
       {
-        "name": "LAMB PUNJABI CURRY",
+        "name": "ADRAKI LAMB DO PYAZA",
         "category": "",
-        "description": "En populär lammrätt i en sås av lök, tomat, paprika, ingefära, koriander och grön chili.",
+        "description": "Lammrostbift, lagas med rödlök, ingefära, chili, citron och indiska \"Panch phoron\" (fem kryddor).",
         "price": "119 kr, takeaway 114 kr",
-        "tags": [],
-        "emoji_tags": []
+        "tags": [
+          "soup"
+        ],
+        "emoji_tags": [
+          "🥣"
+        ]
       },
       {
-        "name": "BAINGAN MIRCH MASALA",
+        "name": "PUDINA CHANA MASALA",
         "category": "",
-        "description": "En traditionell maträtt med aubergine, paprika, tomat, kryddor, örter och koriander.",
+        "description": "Kikärtsgryta med mynta. och currysås, garnerad med friterad lök.",
         "price": "119 kr, takeaway 114 kr",
         "tags": [
           "indian"
@@ -1687,7 +1644,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-21T18:51+01:00",
+    "fetched_at": "2026-12-28T08:24+01:00",
     "tags": [
       "indian",
       "veg",
