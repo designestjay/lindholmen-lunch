@@ -1,11 +1,6 @@
 {
   "BennePastabarScraper": [
     {
-      "date": "2026-12-21",
-      "status": "fresh",
-      "reason": ""
-    },
-    {
       "date": "2026-12-22",
       "status": "fresh",
       "reason": ""
@@ -37,17 +32,17 @@
     },
     {
       "date": "2026-12-30",
+      "status": "fresh",
+      "reason": ""
+    },
+    {
+      "date": "2026-12-31",
       "status": "fresh",
       "reason": ""
     }
   ],
   "BistrotScraper": [
     {
-      "date": "2026-12-21",
-      "status": "fresh",
-      "reason": ""
-    },
-    {
       "date": "2026-12-22",
       "status": "fresh",
       "reason": ""
@@ -79,17 +74,17 @@
     },
     {
       "date": "2026-12-30",
+      "status": "fresh",
+      "reason": ""
+    },
+    {
+      "date": "2026-12-31",
       "status": "fresh",
       "reason": ""
     }
   ],
   "BombayBistroScraper": [
     {
-      "date": "2026-12-21",
-      "status": "fresh",
-      "reason": ""
-    },
-    {
       "date": "2026-12-22",
       "status": "fresh",
       "reason": ""
@@ -123,14 +118,14 @@
       "date": "2026-12-30",
       "status": "fresh",
       "reason": ""
+    },
+    {
+      "date": "2026-12-31",
+      "status": "missing",
+      "reason": "error:ConnectionError"
     }
   ],
   "CuckoosNestScraper": [
-    {
-      "date": "2026-12-21",
-      "status": "fresh",
-      "reason": ""
-    },
     {
       "date": "2026-12-22",
       "status": "fresh",
@@ -165,14 +160,14 @@
       "date": "2026-12-30",
       "status": "fresh",
       "reason": ""
+    },
+    {
+      "date": "2026-12-31",
+      "status": "fresh",
+      "reason": ""
     }
   ],
   "DistrictOneScraper": [
-    {
-      "date": "2026-12-21",
-      "status": "missing",
-      "reason": "http_404"
-    },
     {
       "date": "2026-12-22",
       "status": "missing",
@@ -205,17 +200,17 @@
     },
     {
       "date": "2026-12-30",
+      "status": "missing",
+      "reason": "http_404"
+    },
+    {
+      "date": "2026-12-31",
       "status": "missing",
       "reason": "http_404"
     }
   ],
   "EncounterAsianScraper": [
     {
-      "date": "2026-12-21",
-      "status": "fresh",
-      "reason": ""
-    },
-    {
       "date": "2026-12-22",
       "status": "fresh",
       "reason": ""
@@ -247,17 +242,17 @@
     },
     {
       "date": "2026-12-30",
+      "status": "fresh",
+      "reason": ""
+    },
+    {
+      "date": "2026-12-31",
       "status": "fresh",
       "reason": ""
     }
   ],
   "KooperativetScraper": [
     {
-      "date": "2026-12-21",
-      "status": "missing",
-      "reason": "empty"
-    },
-    {
       "date": "2026-12-22",
       "status": "missing",
       "reason": "empty"
@@ -289,17 +284,17 @@
     },
     {
       "date": "2026-12-30",
+      "status": "missing",
+      "reason": "empty"
+    },
+    {
+      "date": "2026-12-31",
       "status": "missing",
       "reason": "empty"
     }
   ],
   "LsKitchenScraper": [
     {
-      "date": "2026-12-21",
-      "status": "missing",
-      "reason": "empty"
-    },
-    {
       "date": "2026-12-22",
       "status": "missing",
       "reason": "empty"
@@ -331,17 +326,17 @@
     },
     {
       "date": "2026-12-30",
+      "status": "missing",
+      "reason": "empty"
+    },
+    {
+      "date": "2026-12-31",
       "status": "missing",
       "reason": "empty"
     }
   ],
   "MasalaScraper": [
     {
-      "date": "2026-12-21",
-      "status": "fresh",
-      "reason": ""
-    },
-    {
       "date": "2026-12-22",
       "status": "fresh",
       "reason": ""
@@ -373,17 +368,17 @@
     },
     {
       "date": "2026-12-30",
+      "status": "fresh",
+      "reason": ""
+    },
+    {
+      "date": "2026-12-31",
       "status": "fresh",
       "reason": ""
     }
   ],
   "MissFScraper": [
     {
-      "date": "2026-12-21",
-      "status": "fresh",
-      "reason": ""
-    },
-    {
       "date": "2026-12-22",
       "status": "fresh",
       "reason": ""
@@ -417,15 +412,15 @@
       "date": "2026-12-30",
       "status": "fresh",
       "reason": ""
+    },
+    {
+      "date": "2026-12-31",
+      "status": "missing",
+      "reason": "error:ConnectionError"
     }
   ],
   "OishiiScraper": [
     {
-      "date": "2026-12-21",
-      "status": "fresh",
-      "reason": ""
-    },
-    {
       "date": "2026-12-22",
       "status": "fresh",
       "reason": ""
@@ -457,17 +452,17 @@
     },
     {
       "date": "2026-12-30",
+      "status": "fresh",
+      "reason": ""
+    },
+    {
+      "date": "2026-12-31",
       "status": "fresh",
       "reason": ""
     }
   ],
   "RestaurantPier11Scraper": [
     {
-      "date": "2026-12-21",
-      "status": "missing",
-      "reason": "empty"
-    },
-    {
       "date": "2026-12-22",
       "status": "missing",
       "reason": "empty"
@@ -499,17 +494,17 @@
     },
     {
       "date": "2026-12-30",
+      "status": "missing",
+      "reason": "empty"
+    },
+    {
+      "date": "2026-12-31",
       "status": "missing",
       "reason": "empty"
     }
   ],
   "Uni3WorldOfFoodScraper": [
     {
-      "date": "2026-12-21",
-      "status": "fresh",
-      "reason": ""
-    },
-    {
       "date": "2026-12-22",
       "status": "fresh",
       "reason": ""
@@ -541,6 +536,11 @@
     },
     {
       "date": "2026-12-30",
+      "status": "missing",
+      "reason": "empty"
+    },
+    {
+      "date": "2026-12-31",
       "status": "missing",
       "reason": "empty"
     }

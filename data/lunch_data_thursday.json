@@ -1,89 +1,4 @@
 {
-  "BombayBistroScraper": {
-    "day": "thursday",
-    "items": [
-      {
-        "name": "CHILI CHICKEN",
-        "category": "",
-        "description": "Kycklingfilé tillagad med chili, masala, rödlök, paprika, vinäger, ingefära och vitlök.",
-        "price": "129 kr",
-        "tags": [
-          "indian",
-          "chicken"
-        ],
-        "emoji_tags": [
-          "🇮🇳",
-          "🐔"
-        ]
-      },
-      {
-        "name": "BEEF MALAI KORMA",
-        "category": "",
-        "description": "Oxköttgryta tillagad en gräddsås med tomat, kardemumma, rosvatten och smör.",
-        "price": "129 kr",
-        "tags": [
-          "indian"
-        ],
-        "emoji_tags": [
-          "🇮🇳"
-        ]
-      },
-      {
-        "name": "TIKKA MASALA",
-        "category": "ANDRA ALTERNATIV",
-        "description": "Grillad kycklingfilé med rostad paprika och tomater i en krämig sås.",
-        "price": "134 kr",
-        "tags": [
-          "indian",
-          "chicken"
-        ],
-        "emoji_tags": [
-          "🇮🇳",
-          "🐔"
-        ]
-      },
-      {
-        "name": "TANDOORI CHICKEN",
-        "category": "ANDRA ALTERNATIV",
-        "description": "Grillad kyckling med ben, marinerad i yoghurt, kryddor och bockhornsklöver. Serveras med tandoori sås.",
-        "price": "132 kr",
-        "tags": [
-          "indian",
-          "chicken"
-        ],
-        "emoji_tags": [
-          "🇮🇳",
-          "🐔"
-        ]
-      },
-      {
-        "name": "JINGHA HARA",
-        "category": "ANDRA ALTERNATIV",
-        "description": "",
-        "price": "",
-        "tags": [],
-        "emoji_tags": []
-      },
-      {
-        "name": "",
-        "category": "ANDRA ALTERNATIV",
-        "description": "Jätteräkor lagat med färsk basilika, champinjoner och koriander i en het kokossås och grädde.",
-        "price": "145 kr",
-        "tags": [],
-        "emoji_tags": []
-      }
-    ],
-    "stale": false,
-    "fetched_at": "2026-12-24T20:16+01:00",
-    "tags": [
-      "indian",
-      "chicken"
-    ],
-    "emoji_tags": [
-      "🇮🇳",
-      "🐔"
-    ]
-  },
   "CuckoosNestScraper": {
     "day": "thursday",
     "items": [
@@ -175,7 +90,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-24T20:16+01:00",
+    "fetched_at": "2026-12-31T13:57+01:00",
     "tags": [
       "chicken",
       "beef",
@@ -187,339 +102,6 @@
       "🐄",
       "🥗",
       "🍔"
-    ]
-  },
-  "MissFScraper": {
-    "day": "thursday",
-    "items": [
-      {
-        "name": "Lufttorkad skinka/mozzarella/pesto",
-        "category": "Grillad ciabatta",
-        "description": "",
-        "price": "130 kr",
-        "tags": [
-          "pork"
-        ],
-        "emoji_tags": [
-          "🐖"
-        ]
-      },
-      {
-        "name": "Kyckling/bacon/dijoncreme",
-        "category": "Grillad ciabatta",
-        "description": "Serveras med pommes & sallad & dressing",
-        "price": "130 kr",
-        "tags": [
-          "chicken",
-          "salad"
-        ],
-        "emoji_tags": [
-          "🐔",
-          "🥗"
-        ]
-      },
-      {
-        "name": "Mindre ciabbatta av ovan",
-        "category": "Grillad ciabatta",
-        "description": "",
-        "price": "105 kr",
-        "tags": [],
-        "emoji_tags": []
-      },
-      {
-        "name": "kyckling/ mozzarella/ ruccola / mangoraja",
-        "category": "Grillad tortilla",
-        "description": "Serveras med pommes & sallad & dressing",
-        "price": "130 kr",
-        "tags": [
-          "mexican",
-          "chicken",
-          "salad",
-          "taco"
-        ],
-        "emoji_tags": [
-          "🇲🇽",
-          "🐔",
-          "🥗",
-          "🌮"
-        ]
-      },
-      {
-        "name": "Lax/Spenat",
-        "category": "Pajer & Lasagne",
-        "description": "",
-        "price": "110 kr",
-        "tags": [
-          "fish",
-          "pasta",
-          "dessert"
-        ],
-        "emoji_tags": [
-          "🐟",
-          "🍝",
-          "🍰"
-        ]
-      },
-      {
-        "name": "Fetaost/Spenat",
-        "category": "Pajer & Lasagne",
-        "description": "",
-        "price": "110 kr",
-        "tags": [
-          "pasta",
-          "dessert"
-        ],
-        "emoji_tags": [
-          "🍝",
-          "🍰"
-        ]
-      },
-      {
-        "name": "Lasagne",
-        "category": "Pajer & Lasagne",
-        "description": "Serveras med sallad & dressing",
-        "price": "115 kr",
-        "tags": [
-          "salad",
-          "pasta",
-          "dessert"
-        ],
-        "emoji_tags": [
-          "🥗",
-          "🍝",
-          "🍰"
-        ]
-      },
-      {
-        "name": "Dressing",
-        "category": "Pajer & Lasagne",
-        "description": "Rhode Island, chilimango, italiensk, vinäger, vitlök",
-        "price": "kr",
-        "tags": [
-          "pasta",
-          "dessert"
-        ],
-        "emoji_tags": [
-          "🍝",
-          "🍰"
-        ]
-      },
-      {
-        "name": "Kyckling",
-        "category": "Caesarsallad",
-        "description": "",
-        "price": "110 kr",
-        "tags": [
-          "chicken",
-          "salad"
-        ],
-        "emoji_tags": [
-          "🐔",
-          "🥗"
-        ]
-      },
-      {
-        "name": "Räkor",
-        "category": "Caesarsallad",
-        "description": "",
-        "price": "120 kr",
-        "tags": [
-          "salad"
-        ],
-        "emoji_tags": [
-          "🥗"
-        ]
-      },
-      {
-        "name": "Kyckling",
-        "category": "Sallader",
-        "description": "",
-        "price": "115 kr",
-        "tags": [
-          "chicken",
-          "salad"
-        ],
-        "emoji_tags": [
-          "🐔",
-          "🥗"
-        ]
-      },
-      {
-        "name": "Räkor",
-        "category": "Sallader",
-        "description": "",
-        "price": "130 kr",
-        "tags": [
-          "salad"
-        ],
-        "emoji_tags": [
-          "🥗"
-        ]
-      },
-      {
-        "name": "Grekisk",
-        "category": "Sallader",
-        "description": "",
-        "price": "125 kr",
-        "tags": [
-          "salad"
-        ],
-        "emoji_tags": [
-          "🥗"
-        ]
-      },
-      {
-        "name": "Lufttorkad skinka/mozzarella/pesto",
-        "category": "Sallader",
-        "description": "",
-        "price": "125 kr",
-        "tags": [
-          "pork",
-          "salad"
-        ],
-        "emoji_tags": [
-          "🐖",
-          "🥗"
-        ]
-      },
-      {
-        "name": "Chévre/rödbetor/honung/valnötter/granatäpple",
-        "category": "Sallader",
-        "description": "",
-        "price": "125 kr",
-        "tags": [
-          "salad"
-        ],
-        "emoji_tags": [
-          "🥗"
-        ]
-      },
-      {
-        "name": "Tillval",
-        "category": "Sallader",
-        "description": "Bulgur/marinerad pasta/ svartris",
-        "price": "5 kr",
-        "tags": [
-          "salad",
-          "pasta"
-        ],
-        "emoji_tags": [
-          "🥗",
-          "🍝"
-        ]
-      },
-      {
-        "name": "Pokebowl",
-        "category": "Sallader",
-        "description": "sallad, svartris, glasnudlar, mangosalsa, ärtskott, avokado, sojabönor, srirachamayo, räkor och lax",
-        "price": "129 kr",
-        "tags": [
-          "veg",
-          "fish",
-          "salad"
-        ],
-        "emoji_tags": [
-          "🥦",
-          "🐟",
-          "🥗"
-        ]
-      },
-      {
-        "name": "Bibimbap",
-        "category": "Asiatisk",
-        "description": "ris med kimchi/champinjoner/zucchini/ägg/sallad,och gochujang dressing",
-        "price": "135 kr",
-        "tags": [
-          "korean",
-          "salad"
-        ],
-        "emoji_tags": [
-          "🇰🇷",
-          "🥗"
-        ]
-      },
-      {
-        "name": "Panang Curry",
-        "category": "Asiatisk",
-        "description": "",
-        "price": "128 kr",
-        "tags": [
-          "thai"
-        ],
-        "emoji_tags": [
-          "🇹🇭"
-        ]
-      },
-      {
-        "name": "Sushi Tempura 10 bit",
-        "category": "Asiatisk",
-        "description": "Friterad räkor/avokado/gurka/krispsallad/rostad lök",
-        "price": "129 kr",
-        "tags": [
-          "japanese",
-          "sushi"
-        ],
-        "emoji_tags": [
-          "🇯🇵",
-          "🍣"
-        ]
-      },
-      {
-        "name": "Sushi Speciell California 10bit",
-        "category": "Asiatisk",
-        "description": "Friterad krabbröra, avokado, gurka, krispsallad",
-        "price": "129 kr",
-        "tags": [
-          "sushi"
-        ],
-        "emoji_tags": [
-          "🍣"
-        ]
-      },
-      {
-        "name": "Krispig kyckling",
-        "category": "Asiatisk",
-        "description": "Friterade kyckling / gurka / krispsallad / morötter",
-        "price": "125 kr",
-        "tags": [
-          "chicken"
-        ],
-        "emoji_tags": [
-          "🐔"
-        ]
-      }
-    ],
-    "stale": false,
-    "fetched_at": "2026-12-24T20:16+01:00",
-    "tags": [
-      "mexican",
-      "korean",
-      "thai",
-      "japanese",
-      "veg",
-      "pork",
-      "chicken",
-      "fish",
-      "salad",
-      "sushi",
-      "pasta",
-      "taco",
-      "dessert"
-    ],
-    "emoji_tags": [
-      "🇲🇽",
-      "🇰🇷",
-      "🇹🇭",
-      "🇯🇵",
-      "🥦",
-      "🐖",
-      "🐔",
-      "🐟",
-      "🥗",
-      "🍣",
-      "🍝",
-      "🌮",
-      "🍰"
     ]
   },
   "BennePastabarScraper": {
@@ -639,7 +221,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-24T20:16+01:00",
+    "fetched_at": "2026-12-31T13:57+01:00",
     "tags": [
       "chicken",
       "fish",
@@ -657,23 +239,21 @@
     "day": "thursday",
     "items": [
       {
-        "name": "Veckans: Fläskfilé pasta",
+        "name": "Vegetarisk Mån-Tis: Gnocchi",
         "category": "Veckans",
-        "description": "Ostsås – Grönsaker – Tortiglioni – Grana padano – Rucola",
+        "description": "Pesto – Tomat – Grana padano – Rucola",
         "price": "130 kr",
         "tags": [
-          "pork",
-          "pasta"
+          "veg"
         ],
         "emoji_tags": [
-          "🐖",
-          "🍝"
+          "🥦"
         ]
       },
       {
-        "name": "Vegetarisk Mån-Tis: Tortellini",
+        "name": "Vegetarisk Tor– fre: Pannoumiburgare",
         "category": "Veckans",
-        "description": "Ostsås – Grönsaker – Grana padano – Rucola",
+        "description": "",
         "price": "130 kr",
         "tags": [
           "veg"
@@ -697,12 +277,30 @@
         ]
       },
       {
-        "name": "Stängt",
+        "name": "Högrevsburgare",
         "category": "Lunch",
-        "description": "God jul",
+        "description": "Chilimayo – Lökringar – Sallad – Tomat – Pepperjackost – Pommes – Briochbröd",
         "price": "130 kr",
-        "tags": [],
-        "emoji_tags": []
+        "tags": [
+          "beef",
+          "salad"
+        ],
+        "emoji_tags": [
+          "🐄",
+          "🥗"
+        ]
+      },
+      {
+        "name": "Halstrad Kolja",
+        "category": "Lunch",
+        "description": "Sparrisrisotto – Vitvinssås – Fänkålscrudité",
+        "price": "130 kr",
+        "tags": [
+          "fish"
+        ],
+        "emoji_tags": [
+          "🐟"
+        ]
       },
       {
         "name": "Torsdags Dessert!",
@@ -718,22 +316,22 @@
       }
     ],
     "stale": false,
-    "source_week": 52,
-    "fetched_at": "2026-12-24T20:16+01:00",
+    "source_week": 53,
+    "fetched_at": "2026-12-31T13:57+01:00",
     "tags": [
       "veg",
-      "pork",
       "chicken",
+      "beef",
+      "fish",
       "salad",
-      "pasta",
       "dessert"
     ],
     "emoji_tags": [
       "🥦",
-      "🐖",
       "🐔",
+      "🐄",
+      "🐟",
       "🥗",
-      "🍝",
       "🍰"
     ]
   },
@@ -1056,7 +654,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-24T20:16+01:00",
+    "fetched_at": "2026-12-31T13:57+01:00",
     "tags": [
       "japanese",
       "veg",
@@ -1347,7 +945,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-24T20:16+01:00",
+    "fetched_at": "2026-12-31T13:57+01:00",
     "tags": [
       "japanese",
       "korean",
@@ -1377,9 +975,9 @@
     "day": "thursday",
     "items": [
       {
-        "name": "TANDOORI CHICKEN TIKKA",
+        "name": "GARLIC TIKKA",
         "category": "",
-        "description": "Kyckingfilé marinerad i lime, yoghurt och tandoori masala. Serveras med tandoorsås.",
+        "description": "Kycklingfilé marinerad i vitlök, ingefära, grön chili, yoghurt och lime. Serveras med tandoorisås.",
         "price": "119 kr, takeaway 114 kr",
         "tags": [
           "indian",
@@ -1391,17 +989,17 @@
         ]
       },
       {
-        "name": "KOLHAPURI GOSHT",
+        "name": "LAMB HYDERABAD",
         "category": "",
-        "description": "Het lammrätt med svartpeppar, kokosmjölk och koriander.",
+        "description": "Lamm med färsk koriander, mynta och grön chili i kokosmjölk.",
         "price": "119 kr, takeaway 114 kr",
         "tags": [],
         "emoji_tags": []
       },
       {
-        "name": "PANCHRATNA DAL",
+        "name": "DAL TADKA",
         "category": "",
-        "description": "Linsgryta med fem sorters linser. Ordet \"panchratna\" betyder fem juveler.",
+        "description": "Flamberade linser (Toor Dal ellr Arhar Dal) med traditionella indiska kryddor och koriander.",
         "price": "119 kr, takeaway 114 kr",
         "tags": [
           "indian"
@@ -1654,7 +1252,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-24T20:16+01:00",
+    "fetched_at": "2026-12-31T13:57+01:00",
     "tags": [
       "indian",
       "veg",
