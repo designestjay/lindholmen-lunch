@@ -121,8 +121,8 @@
     },
     {
       "date": "2026-12-31",
-      "status": "missing",
-      "reason": "error:ConnectionError"
+      "status": "fresh",
+      "reason": ""
     }
   ],
   "CuckoosNestScraper": [
@@ -415,8 +415,8 @@
     },
     {
       "date": "2026-12-31",
-      "status": "missing",
-      "reason": "error:ConnectionError"
+      "status": "fresh",
+      "reason": ""
     }
   ],
   "OishiiScraper": [
