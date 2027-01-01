@@ -3,9 +3,9 @@
     "day": "friday",
     "items": [
       {
-        "name": "GARLIC CHICKEN",
+        "name": "CHICKEN TIKKA",
         "category": "",
-        "description": "Kycklingfilé marinerad i vitlök, grönchili, spiskummin serveras med tandoori sås.",
+        "description": "Grillad kycklingfilé marinerad i lime, yoghurt och tandoori masala, serveras med tandoori sås.",
         "price": "129 kr",
         "tags": [
           "indian",
@@ -17,16 +17,12 @@
         ]
       },
       {
-        "name": "BAINGAN GHOST",
+        "name": "HYDRABADI GHOST",
         "category": "",
-        "description": "Lammkött tillagad med aubergine, lök, garam masala och grön chili. Tre dagens vegetariska rätter och raita (kan fås vegansk)",
+        "description": "Lammköttgryta med senap, lök, tomat, vitlök, sesamfrön, mynta, grön chili och kokos. Tre dagens vegetariska rätter och raita (kan fås vegansk)",
         "price": "129 kr",
-        "tags": [
-          "indian"
-        ],
-        "emoji_tags": [
-          "🇮🇳"
-        ]
+        "tags": [],
+        "emoji_tags": []
       },
       {
         "name": "TIKKA MASALA",
@@ -74,7 +70,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-25T15:13+01:00",
+    "fetched_at": "2027-01-01T14:30+01:00",
     "tags": [
       "indian",
       "chicken"
@@ -385,7 +381,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-25T15:13+01:00",
+    "fetched_at": "2027-01-01T14:30+01:00",
     "tags": [
       "mexican",
       "korean",
@@ -534,7 +530,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-25T15:13+01:00",
+    "fetched_at": "2027-01-01T14:30+01:00",
     "tags": [
       "chicken",
       "fish",
@@ -552,23 +548,21 @@
     "day": "friday",
     "items": [
       {
-        "name": "Veckans: Fläskfilé pasta",
+        "name": "Vegetarisk Mån-Tis: Gnocchi",
         "category": "Veckans",
-        "description": "Ostsås – Grönsaker – Tortiglioni – Grana padano – Rucola",
+        "description": "Pesto – Tomat – Grana padano – Rucola",
         "price": "130 kr",
         "tags": [
-          "pork",
-          "pasta"
+          "veg"
         ],
         "emoji_tags": [
-          "🐖",
-          "🍝"
+          "🥦"
         ]
       },
       {
-        "name": "Vegetarisk Mån-Tis: Tortellini",
+        "name": "Vegetarisk Tor– fre: Pannoumiburgare",
         "category": "Veckans",
-        "description": "Ostsås – Grönsaker – Grana padano – Rucola",
+        "description": "",
         "price": "130 kr",
         "tags": [
           "veg"
@@ -592,30 +586,54 @@
         ]
       },
       {
-        "name": "Stängt",
+        "name": "Nattbakat högrev",
         "category": "Lunch",
-        "description": "God jul",
+        "description": "Kantarellrisotto – Rödvinssky – Rucola& Rödlök",
+        "price": "130 kr",
+        "tags": [
+          "beef"
+        ],
+        "emoji_tags": [
+          "🐄"
+        ]
+      },
+      {
+        "name": "Laxfärsbiff",
+        "category": "Lunch",
+        "description": "Hollandaise – Gurka & rädissallad – Rostad potatis",
+        "price": "130 kr",
+        "tags": [
+          "fish"
+        ],
+        "emoji_tags": [
+          "🐟"
+        ]
+      },
+      {
+        "name": "God jul",
+        "category": "Lunch",
+        "description": "",
         "price": "130 kr",
         "tags": [],
         "emoji_tags": []
       }
     ],
     "stale": false,
-    "source_week": 52,
-    "fetched_at": "2026-12-25T15:13+01:00",
+    "source_week": 53,
+    "fetched_at": "2027-01-01T14:30+01:00",
     "tags": [
       "veg",
-      "pork",
       "chicken",
-      "salad",
-      "pasta"
+      "beef",
+      "fish",
+      "salad"
     ],
     "emoji_tags": [
       "🥦",
-      "🐖",
       "🐔",
-      "🥗",
-      "🍝"
+      "🐄",
+      "🐟",
+      "🥗"
     ]
   },
   "OishiiScraper": {
@@ -937,7 +955,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-25T15:13+01:00",
+    "fetched_at": "2027-01-01T14:30+01:00",
     "tags": [
       "japanese",
       "veg",
@@ -1228,7 +1246,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-25T15:13+01:00",
+    "fetched_at": "2027-01-01T14:30+01:00",
     "tags": [
       "japanese",
       "korean",
@@ -1258,40 +1276,40 @@
     "day": "friday",
     "items": [
       {
-        "name": "MALVANI CHICKEN",
+        "name": "PALAK CHICKEN",
         "category": "",
-        "description": "Kycklingfilé i en sås av kokoskräm, röd chili och Malvani masala.",
+        "description": "Kycklingfilé med spenat, paprika, grön chili, ingeföra och vitlök.",
         "price": "119 kr, takeaway 114 kr",
         "tags": [
-          "indian",
           "chicken"
         ],
         "emoji_tags": [
-          "🇮🇳",
           "🐔"
         ]
       },
       {
-        "name": "FISH TIKKA",
+        "name": "MEEN MOILEE",
         "category": "",
-        "description": "Marinerad, Grillad lax i husets kryddor. Serveras med tandoorisås.",
+        "description": "Marinerad och Grillad laxflé med senapsfrö, lök, kumminpulver och kokosmjölk.",
         "price": "119 kr, takeaway 114 kr",
         "tags": [
-          "indian",
           "fish"
         ],
         "emoji_tags": [
-          "🇮🇳",
           "🐟"
         ]
       },
       {
-        "name": "CHANA PUMPA CURRY",
+        "name": "TOFU KADHAI",
         "category": "",
-        "description": "Kikärtsgsyta med pumpa tillagad med senap, kokos, curry, fänkål och chili",
+        "description": "Tofu tillagad med tomat, paprika och champinjoner, smaksatt med ingefära, koriander Och on.",
         "price": "119 kr, takeaway 114 kr",
-        "tags": [],
-        "emoji_tags": []
+        "tags": [
+          "veg"
+        ],
+        "emoji_tags": [
+          "🥦"
+        ]
       },
       {
         "name": "SUBZI THALI",
@@ -1537,7 +1555,7 @@
       }
     ],
     "stale": false,
-    "fetched_at": "2026-12-25T15:13+01:00",
+    "fetched_at": "2027-01-01T14:30+01:00",
     "tags": [
       "indian",
       "veg",
